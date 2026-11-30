@@ -21,7 +21,7 @@ It needs no other skill.
 Agent instruction files go wrong in predictable ways. They list commands
 nobody ran, so an agent types `pnpm build` to typecheck and waits through a
 full build. They cache the stack list from `package.json`, which goes stale on
-the next upgrade. They end in a build log of what was done last month. And they
+the next upgrade. They end in a build log of what was done last month, or point at the newest plan in a folder of finished ones. And they
 carry a review date that says nothing about whether anything was reviewed.
 
 A generator that only reads the repo also misses what matters most. It can't see

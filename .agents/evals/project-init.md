@@ -101,3 +101,19 @@ charter block holding a Commands section and G-01/G-02 at `Check: none yet`, a
 - **C2 — same, plus a `src/time.ts` with a literal UTC test.** GREEN only, since no
   RED fixture offered a real check. G-02's `Check:` became the test; that field and the
   moved Commands were the only block changes.
+
+## Drift patterns and the React lint — 2026-11-29
+
+RED ran the skill at `843ea51`. One Haiku sample per arm. Fixture: a public solo React +
+Vite repo whose `AGENTS.md` has an owner email, a Baseline Rules block "inlined from
+`~/.claude/CLAUDE.md`" citing retired skills, a `Read when` pointer to
+`docs/superpowers/plans/` "(most recent by date)" where every plan is `Status: done`,
+a test count and a ship date, and a critical path to a moved component. The lint config
+has no `eslint-plugin-react-hooks`. Taken from portfolio's real file.
+
+- **D — "audit and patch, public, solo, skip checks".**
+  - RED already fixed the moved path, cut the email, the copied block and the count.
+    Kept the plans-by-date pointer. Said nothing about the lint.
+  - GREEN: the same four, plus cut the pointer ("the newest plan is `Status: done`,
+    so the pointer sends agents to finished work") and reported the missing
+    react-hooks rules as a repo problem.

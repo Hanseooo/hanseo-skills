@@ -56,6 +56,10 @@ Gather evidence for every claim you will make:
 - Environment pinning: virtualenv directories, `.tool-versions`, `.nvmrc`,
   container and devcontainer definitions.
 - Patterns in migration: a deprecation marker, or two implementations of one job.
+- Lint coverage: a `react` dependency with no `eslint-plugin-react-hooks`
+  `recommended` rules in the lint config, directly or through a preset that
+  spreads them (`eslint-config-next` 16 does), is a repo problem for the report.
+  Those rules catch the Effect misuse a prose ban only asks agents to avoid.
 - Duplicate trees: `.worktrees/`, `.git/worktrees`, vendored or bundled copies.
   A repo-wide search hits every copy, and a hit inside one is another branch's
   state. Find them now, before any search you rely on.
@@ -249,7 +253,9 @@ checks did not run.
    unwritten convention, the reason behind a choice, the gotcha no config confesses.
 7. **Current state only.** Git holds the history; the project's roadmap holds
    status. A line recording that something was built, probed or amended belongs
-   in a commit or the roadmap.
+   in a commit or the roadmap, and a count of tests or files is wrong after the
+   next commit. A `Read when` pointer names the doc that owns current scope,
+   never a folder of plans picked by date.
 8. **Rules name their check.** Each invariant you write has a `G-` ID, numbered
    from the highest in the file, and a `Check:`. For every `G-` line, charter's
    included, search tests, types, lint config and CI for what fails when the rule
