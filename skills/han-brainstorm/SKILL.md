@@ -30,7 +30,7 @@ ask what it is for.
    instead of asking for it.
 4. Play back each part as soon as you can describe it, in a few sentences, with
    your guesses marked as guesses, and ask what is wrong or missing. When the
-   user named an instance, reference or example, the outcome says whether you
+   user named an instance, reference or example, the playback says whether you
    read it as the target or as one case of a wider goal: "reading Stripe's
    checkout as one case of a checkout that fits on one screen."
 

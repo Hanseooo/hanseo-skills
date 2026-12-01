@@ -14,8 +14,8 @@ encodes that trade.
 ## Steps
 
 1. **Read the repo.** Root listing, manifest scripts and lockfile, Playwright
-   or other test config, `AGENTS.md`, `CLAUDE.md`, `docs/agents/issue-tracker.md`,
-   `git remote -v`. Done when every `<slot>` in the template has a value from
+   or other test config, `AGENTS.md`, any `CLAUDE.md` step 4 names,
+   `docs/agents/issue-tracker.md`, `git remote -v`. Done when every `<slot>` in the template has a value from
    evidence, an answer to collect in step 2, or a placeholder this file names.
 
 2. **Ask once.** One numbered round, only what the repo cannot show: event
