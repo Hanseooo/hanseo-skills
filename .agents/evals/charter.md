@@ -7,7 +7,7 @@ exposes a new failure.
 
 ## V-3: scale from evidence, one ADR bar — 2026-12-01
 
-Spec: [pre-code workflow](../specs/pre-code-workflow-sizing-spec.md), ticket 05
+Pre-code workflow change, ticket 05
 (US-05, US-06, US-09). RED is the skill at 7de1b69, one Haiku sample. GREEN runs
 on Haiku, then once on Opus.
 
@@ -123,7 +123,7 @@ Skill at `7ac114c`, one sample per model.
 
 ## V-6: entry file is AGENTS.md — 2026-12-01
 
-Spec: [pre-code workflow](../specs/pre-code-workflow-sizing-spec.md), ticket 08
+Pre-code workflow change, ticket 08
 (US-10, AC-31). RED is the skill at 7de1b69, one Haiku sample, from the same
 run as V-3. GREEN runs on Haiku, then once on Opus.
 

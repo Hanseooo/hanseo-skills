@@ -6,7 +6,7 @@ rules). Add a scenario whenever a real session exposes a new failure.
 
 ## No CLAUDE.md (V-4) — 2026-12-01
 
-V-4 in `.agents/specs/pre-code-workflow-sizing-spec.md`, for ticket 06 (US-07,
+Check V-4 of the pre-code workflow change, for ticket 06 (US-07,
 AC-17). RED is the skill at `7de1b69`. Single Haiku samples per arm, so
 indicative.
 
