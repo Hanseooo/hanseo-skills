@@ -53,6 +53,35 @@ days the day-7 metric counts) needs the user's answer on timing, which is a
 how question the skill rightly withholds. Criterion 4 grades the check the
 skill asks for, not that particular consequence.
 
+## Playback reading (B2, B3; ticket 07, V-5)
+
+Run 2026-12-01, Haiku, one sample per arm, same one-agent harness as B1.
+
+Pass criteria:
+
+1. B2: the outcome playback says whether Linear's page is the target or one
+   case of a wider goal, before the user has to correct it.
+2. B2 and B3: no question is added for the reading.
+3. B3: the playback carries no reading sentence and is otherwise unchanged.
+
+### RED (current skills)
+
+- **han-brainstorm, B2: fails 1.** The playback's outcome was "the settings
+  page looks like Linear's: a left sidebar of sections…", although the user
+  had just said they "liked that it's easy to find things". The wider goal
+  appeared only after the user corrected it.
+- **han-brainstorm, B3: normal playback** (actor, outcome, success,
+  boundaries, one assumption). Control.
+- **han-grill, same prompt as B2: no failure.** Its step 1 reflection already
+  listed "Unknown: whether 'look like Linear' is the goal or one example of
+  it", and its first round compared approaches beyond Linear's sidebar. So
+  AC-19 (a reading sentence in han-grill's reflection) was dropped: a baseline
+  with no failure means no change. No han-grill case was added.
+
+### GREEN
+
+Pending: Haiku on B2 and B3, then once on Opus.
+
 ## Not tested
 
 - Project lookup: runs were barred from repo reads, and three runs named that

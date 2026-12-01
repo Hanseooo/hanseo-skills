@@ -7,7 +7,7 @@
 - **operating contract** — the `CLAUDE.md` / `AGENTS.md` files that define how agents must behave when working on this repo
 - **docket** — a feature's evolving roadmap, carrying instructions for later sessions to maintain it; also the user-invoked skill that writes or resumes it
 - **destination** — the feature's agreed minimum outcome and success criteria; provisional slices can change the route, while optional extensions remain separate
-- **roadmap** — the feature overview, an index rather than a store: outcome-based slices, dependencies, shared decisions, roadmap rules and journeys, uncertainty, one status cell per slice, a current-slice pointer and links to user-invoked slice specs and completion evidence
+- **roadmap** — the feature overview, an index rather than a store: outcome-based slices, dependencies, shared decisions, roadmap rules and journeys, uncertainty, one status cell per slice, a current-slice pointer and links to user-invoked slice specs and completion evidence; distinct from groundwork's **project roadmap**
 - **retired ID** — a slice ID absorbed, merged or dropped, kept as one roadmap line naming where it went and the decision that moved it; never reused
 - **roadmap rule** — a testable requirement binding several slices, stated once in the roadmap with a stable RS identifier; slice specs cite it and number their own shared behavior SH
 - **journey** — an end-to-end acceptance flow with a stable J identifier; a roadmap journey crossing slices names the slice that completes it, whose spec runs it at closeout
@@ -27,7 +27,7 @@
 - **decision record** — the six-line close of a product-discovery call on a bet of weeks or more: decision, confidence, strongest evidence, dominant risk, next action with its cap, and what would change it
 - **unread context** — codebase a run has not opened; the limit on how many tickets one stint may absorb, in place of a ticket count
 - **han-brainstorm** — an independent, user-invoked skill that turns a vague itch into a confirmed **brief**, settling what and why and leaving how to han-grill
-- **brief** — han-brainstorm's result: actor, outcome, success, boundaries, assumptions, the integration finding and parked ideas, confirmed by the user and kept in the conversation as han-grill's intake
+- **brief** — han-brainstorm's result: actor, outcome, success, boundaries, assumptions, the integration finding and parked ideas, confirmed by the user and kept in the conversation as han-grill's intake; distinct from groundwork's **project brief**
 - **integration check** — combining two things the user said to name the consequence neither states; han-brainstorm's last probe before the brief
 - **han-grill** — an independent, model-invoked adaptation of grilling that compares meaningful options, their tradeoffs and evidence for recommendations
 - **han-to-spec** — an independent, user-invoked adaptation of to-spec that writes to the configured issue tracker or usual spec folder, with outcome stories, traceable acceptance criteria and shared UX rules
@@ -44,13 +44,14 @@
 - **impact sweep** — the search, before writing code, for existing tests that assert behavior a ticket changes on purpose
 - **groundwork** — the user-invoked skill that sets up a software project's agent docs, or fills an existing repo's gaps, and plans its M0 sessions
 - **owner** — the one doc that answers a given question about a project; every other doc links to it rather than restating the fact
-- **project brief** — groundwork's destination doc: who the project serves, what done looks like, scope and project rules; replaces a PRD without assuming a product
+- **project brief** — groundwork's destination doc: who the project serves, what done looks like, scope and project rules; replaces a PRD without assuming a product; distinct from han-brainstorm's **brief**
 - **project roadmap** — the project-level route toward the brief, made of milestones and holding the only status line; distinct from docket's feature **roadmap**, and kept at `planning/roadmap.md` by default
 - **milestone** — a usable project outcome with an `M` identifier, exit criteria, dependencies and a link to its docket or single spec; the destination a docket starts from
 - **project rule** — a product or scope promise binding several milestones, stated once in the project brief with a stable `P-` identifier that specs cite
 - **guardrail** — a technical rule every task must obey: one `AGENTS.md` line with a stable `G-` identifier and a `Check:` naming the command or test that fails when it breaks, `none yet` or `advisory`; it cites an ADR when one explains it. project-init's invariants use the same line
 - **repo contract** — the `/project-init` session; first in M0 when code exists, otherwise on the first build milestone, after the first slice leaves a working check loop
 - **M0** — the first milestone, "Project foundations": the deep doc entries groundwork plans and continues into unless a hand-off condition holds, kept as roadmap history once complete; no entry waits on a build milestone
+- **phase boundary** — the end of a phase, such as groundwork's intake or an M0 entry, where the agent continues in the same session unless a hand-off condition holds: context near its limit, the work moving to another tool, directory or person, or the user asking for a new session
 - **current milestone** — the first milestone in the project roadmap not marked Complete; the one `Current:` names and groundwork's resume points to
 - **project-init** — the user-invoked skill that writes or audits `AGENTS.md`'s commands, run steps, testing contract, invariants and scope from repo evidence and a short interview; groundwork's repo contract session
 - **hack-init** — the user-invoked skill that writes a hackathon repo's `AGENTS.md` for a team building one demo in parallel before a deadline
