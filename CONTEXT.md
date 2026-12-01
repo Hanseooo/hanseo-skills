@@ -42,7 +42,7 @@
 - **review budget** — how many `/code-review` runs a build run may spend; `/han-implement-spec` defaults to one, spent on the riskiest gate, because the user reviews the finished branch
 - **riskiest gate** — the review of the risky upstream ticket ranked first by blast radius, then complexity, then dependents, held before its dependents start
 - **impact sweep** — the search, before writing code, for existing tests that assert behavior a ticket changes on purpose
-- **groundwork** — the user-invoked skill that sets up a software project's agent docs, or fills an existing repo's gaps, and plans its M0 sessions
+- **groundwork** — the user-invoked skill that sets up a software project's agent docs, or fills an existing repo's gaps, and plans its M0 entries
 - **owner** — the one doc that answers a given question about a project; every other doc links to it rather than restating the fact
 - **project brief** — groundwork's destination doc: who the project serves, what done looks like, scope and project rules; replaces a PRD without assuming a product; distinct from han-brainstorm's **brief**
 - **project roadmap** — the project-level route toward the brief, made of milestones and holding the only status line; distinct from docket's feature **roadmap**, and kept at `planning/roadmap.md` by default
@@ -50,11 +50,11 @@
 - **project rule** — a product or scope promise binding several milestones, stated once in the project brief with a stable `P-` identifier that specs cite
 - **guardrail** — a technical rule every task must obey: one `AGENTS.md` line with a stable `G-` identifier and a `Check:` naming the command or test that fails when it breaks, `none yet` or `advisory`; it cites an ADR when one explains it. project-init's invariants use the same line
 - **ADR bar** — charter's test for writing an ADR: hard to reverse (lock-in such as a database, message bus, auth provider or deployment target, or a library that would take a quarter to swap out), surprising without context, and a real tradeoff; a pick below it goes in `architecture.md` with its reason
-- **repo contract** — the `/project-init` session; first in M0 when code exists, otherwise on the first build milestone, after the first slice leaves a working check loop
+- **repo contract** — the `/project-init` entry; first in M0 when code exists, otherwise on the first build milestone, after the first slice leaves a working check loop
 - **M0** — the first milestone, "Project foundations": the deep doc entries groundwork plans and continues into unless a hand-off condition holds, kept as roadmap history once complete; no entry waits on a build milestone
 - **phase boundary** — the end of a phase, such as groundwork's intake or an M0 entry, where the agent continues in the same session unless a hand-off condition holds: context near its limit, the work moving to another tool, directory or person, or the user asking for a new session
 - **current milestone** — the first milestone in the project roadmap not marked Complete; the one `Current:` names and groundwork's resume points to
-- **project-init** — the user-invoked skill that writes or audits `AGENTS.md`'s commands, run steps, testing contract, invariants and scope from repo evidence and a short interview; groundwork's repo contract session
+- **project-init** — the user-invoked skill that writes or audits `AGENTS.md`'s commands, run steps, testing contract, invariants and scope from repo evidence and a short interview; groundwork's repo contract entry
 - **hack-init** — the user-invoked skill that writes a hackathon repo's `AGENTS.md` for a team building one demo in parallel before a deadline
 - **demo journey** — the steps a judge sees; hack-init makes it the spec's acceptance journey and the scope every ticket serves
 - **walking skeleton** — hack-init's ticket 01: the app deployed, the demo screens reachable on mock data, the contract files written and the demo smoke running in CI; every other ticket waits on it

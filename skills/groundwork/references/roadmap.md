@@ -65,5 +65,5 @@ needs. Write it at the hand-off, not into the roadmap at intake:
 - what to update afterwards: this M0 entry, and a `Read when` line in `AGENTS.md`
   for the new doc
 
-M0 is complete when every session is done or the user drops it; no M0 entry
+M0 is complete when every entry is done or the user drops it; no M0 entry
 waits on a build milestone. The roadmap keeps it as history.

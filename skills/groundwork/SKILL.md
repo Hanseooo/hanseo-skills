@@ -88,8 +88,8 @@ command problem the audit found is reported, and every open question has a home.
 M0, "Project foundations", is the first milestone in the project roadmap. Each
 entry is one phase:
 
-- **Architecture** → `/charter`. Its kickoff names the entry file that holds its
-  contract block: `AGENTS.md`, unless the repo chose `CLAUDE.md`.
+- **Architecture** → `/charter`. Its contract block goes in `AGENTS.md`, unless the
+  repo chose `CLAUDE.md`; a hand-off's kickoff names that file.
 - **Design** → `/groundwork design`, then the user's grilling skill
   (`/han-grill`) on the agenda it lists, then "write it", all in one session.
 - **Brief**, when intake could not name a destination → the grilling skill,
