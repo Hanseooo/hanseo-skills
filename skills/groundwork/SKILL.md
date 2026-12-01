@@ -49,7 +49,7 @@ confirmation. How to reason, what to ask and which sections fit stay open.
 1. Before writing a fact, find its owner. Another doc owns it → link.
 2. Commands belong to `/project-init`. Intake leaves an existing Commands
    section exactly as it is, wrong lines included, and lists each problem in
-   the report and in the `/project-init` session's kickoff.
+   the report, and in the `/project-init` kickoff when that entry is handed off.
 3. An unanswered question becomes an M0 entry or a brief open question. Prose
    states only what is settled.
 4. A doc whose trigger is unmet stays unwritten.
@@ -86,10 +86,9 @@ command problem the audit found is reported, and every open question has a home.
 ## M0 sessions
 
 M0, "Project foundations", is the first milestone in the project roadmap. Each
-entry is one phase with a kickoff prompt (shape in
-[references/roadmap.md](references/roadmap.md)):
+entry is one phase:
 
-- **Architecture** → `/charter`. The kickoff names the entry file that holds its
+- **Architecture** → `/charter`. Its kickoff names the entry file that holds its
   contract block: `AGENTS.md`, unless the repo chose `CLAUDE.md`.
 - **Design** → `/groundwork design`, then the user's grilling skill
   (`/han-grill`) on the agenda it lists, then "write it", all in one session.
@@ -118,7 +117,8 @@ next entry in this session unless a hand-off condition holds:
 
 Continuing keeps this session's reasoning as a primary source; a hand-off
 passes on a summary. A hand-off names the next entry's exact command, in the
-form its tool uses, and gives its kickoff. Either way, a finished entry is
+form its tool uses, and gives its kickoff (shape in
+[references/roadmap.md](references/roadmap.md)). Either way, a finished entry is
 marked done with its link. After M0's last entry, the next step is the current
 milestone: name it and how to start it, as in Resume step 3.
 

@@ -14,7 +14,7 @@ Current: M<n> — <link to its docket, or its single spec>
 ## M0 — Project foundations
 Status: In progress
 Sessions:
-- [ ] <Session name> — <commands to type> — <one-line kickoff, or "see below">
+- [ ] <Session name> — <commands to type>
   Needs: <docs or decisions it reads>. Writes: <doc>. Done: <link once written>
 
 ## M1 — <usable outcome>
@@ -56,7 +56,8 @@ Evidence: <link once complete>
 ## M0 kickoff prompts
 
 An M0 entry handed off at a phase boundary (`SKILL.md`) starts without this
-session's context, so its kickoff carries what that session needs:
+session's context, so the hand-off gives a kickoff carrying what that session
+needs. Write it at the hand-off, not into the roadmap at intake:
 
 - what to read first (the brief, this roadmap, relevant existing docs)
 - what to settle, as topics, never pre-made answers
