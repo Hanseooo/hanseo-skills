@@ -14,6 +14,7 @@ the first module is built.
 - Codebase health audit → improve-codebase-architecture / improve
 - "What should I work on next?" → improve
 - Feature-level design → `/han-brainstorm`, then `/han-grill`
+- Stress-testing a plan against the docs → `/han-grill-with-docs`
 - Scaffolding (directory trees, boilerplate, stubs) → nothing; never do this
 
 ## Route check (always first)
@@ -43,8 +44,8 @@ the first module is built.
 4. **Propose 2–3 architecture shapes** with tradeoffs and a recommendation, using
    `references/heuristics.md`. Discuss one question at a time until approved.
 5. **Write the artifacts the project needs**, stating the evidence for each, from
-   `references/templates/`. No scale rules one out: a small project with an
-   external service may get a short architecture.md. Merge, never overwrite:
+   `references/templates/`. A small project with an external service may still
+   get a short architecture.md. Merge, never overwrite:
    existing ADRs keep their own format and numbering; existing architecture.md
    is amended.
    The contract is a section between `charter:begin` and `charter:end` markers,

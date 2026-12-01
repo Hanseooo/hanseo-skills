@@ -34,8 +34,9 @@ fixes:
 2. ADRs — locked decisions, each with a named escape hatch
 3. A per-project operating contract referencing both, with each guardrail naming
    its check. It goes in `AGENTS.md`, a new one when the repo has neither entry
-   file. A repo whose `CLAUDE.md` holds more than an import of `AGENTS.md` keeps
-   it in `CLAUDE.md`
+   file. A repo whose `CLAUDE.md` (or `.claude/CLAUDE.md`, `CLAUDE.local.md`)
+   holds more than an import of `AGENTS.md` keeps it there, and when an
+   `AGENTS.md` exists without that import, charter proposes the import line
 
 No code, no runtime, no vendor lock-in — just `SKILL.md` plus reference
 markdown files that any agent capable of reading files and following
