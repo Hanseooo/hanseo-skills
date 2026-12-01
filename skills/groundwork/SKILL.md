@@ -134,7 +134,8 @@ milestone** is the first one not Complete.
    the milestones it covers. M0 stays closed as history: accepted findings,
    consolidation and layout moves become entries under the current milestone.
 3. **Next milestone.** Once M0 is complete, name the current milestone and how
-   to start it: `/han-grill` to settle it, then `/docket` when it needs several
-   specs or `/han-to-spec` when one will do, or the user's own skills. The last
+   to start it. It has a docket or spec → point to it. It has neither yet →
+   `/han-grill` to settle it, then `/docket` when it needs several specs or
+   `/han-to-spec` when one will do, or the user's own skills. The last
    milestone is Complete → say the brief's done is reached, or ask what comes
    next.

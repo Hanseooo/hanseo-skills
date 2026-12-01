@@ -147,9 +147,9 @@ the project needs and why. In an existing repo it first audits each doc as
 present, stale, competing, unrouted or missing. You see every draft in one
 message before anything is written. It then continues into M0's first entry,
 or names the command to start it when it hands off. Run `/groundwork` again
-later and it resumes M0 instead of starting over. Each time a milestone
-completes, it re-runs the audit, files what you accept under the current
-milestone, and names the command that starts the next one.
+later and it resumes M0 instead of starting over. Run it again after a
+milestone completes and it re-runs the audit, files what you accept under the
+current milestone, and names the command that starts the next one.
 
 On a new project the usual order is `/groundwork`, `/charter`, the first build
 slice, then `/project-init`. groundwork schedules charter and you can decline

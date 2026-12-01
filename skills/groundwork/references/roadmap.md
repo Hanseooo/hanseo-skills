@@ -50,7 +50,8 @@ Evidence: <link once complete>
   milestones, dockets track slices, the tracker tracks tickets. `Status:` is
   one of the four values above, and `Current:` holds only the milestone and
   its link (M0 has none); read slice and ticket progress from the docket or
-  tracker. `Current:` moves when the next milestone starts.
+  tracker. `Current:` names the current milestone, the first not Complete;
+  when it has no docket or spec yet, the link slot says so.
 
 ## M0 kickoff prompts
 

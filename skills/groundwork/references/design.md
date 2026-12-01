@@ -24,8 +24,8 @@ grilling skill installed → mark the M0 entry "needs a grilling skill" and stop
 
 A flow, layout or look that needs a runnable answer, found here or during the
 grill → run `/prototype` on that question, phrased as the question ("what
-should the popup look like?"). `/prototype` picks its own branch and keeps the
-prototype off main. Note its verdict and branch, then continue the agenda or
+should the popup look like?"). `/prototype` chooses logic or UI itself and
+keeps the prototype off main. Note its verdict and branch, then continue the agenda or
 grill from that result. `/prototype` not installed → the M0 entry reads "needs
 /prototype" for those topics, and the rest of the path runs as usual.
 
@@ -43,5 +43,5 @@ block a section. Include a section only when it is settled; open topics go
 under **Open questions**. A topic a prototype settled gets its verdict and a
 pointer to the prototype's branch. Where a design system or tokens already
 live in code (CSS variables, a theme or Tailwind config), point to that file.
-Then add the `AGENTS.md` routing row for UI work, mark the M0 entry done with
-its link, and make groundwork's phase-boundary call.
+Then add the `AGENTS.md` routing row for UI work and make groundwork's
+phase-boundary call.
