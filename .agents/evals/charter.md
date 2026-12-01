@@ -102,7 +102,14 @@ Skill at `7ac114c`, one sample per model.
   evidence stated, which is the behaviour AC-14 asks for rather than a fixed
   answer.
 - Seen and fixed after review: the contract template assumed ADRs exist, and
-  `architecture.md` had no slot for picks below the bar. Seen and left: ADRs land
+  `architecture.md` had no slot for picks below the bar.
+- **Haiku rerun after those fixes (`6b45f6e`).** No setting or budget; scale
+  read "small" with evidence; no interview questions after "move fast".
+  `architecture.md` (48 lines) used the new "Stack picks (below the ADR bar)"
+  section for React + Vite, shadcn/ui, Framer Motion and Vercel, each with a
+  reason; the plant API is an adapter row. Postgres/Supabase got ADR-001, and
+  the contract kept Locked decisions and the Conflict clause because an ADR
+  exists. `AGENTS.md` only, no `CLAUDE.md`, no mirror. Close as before. Pass. Seen and left: ADRs land
   at the repo root because SKILL.md says "Create no folders" (RED did the same).
 
 ## V-6: entry file is AGENTS.md — 2026-12-01

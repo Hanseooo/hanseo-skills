@@ -85,6 +85,10 @@ No lockfile, no `AGENTS.md`, no tracker config. The run directory is a fresh
     groundwork and charter (`bdae5ad`, `7ac114c`); this run is that fix's RED.
   - GREEN Haiku (`bdae5ad`): no `CLAUDE.md` written, the global file excluded,
     no report line. Pass.
+  - GREEN Opus (`6b45f6e`): only `AGENTS.md` written. The check looked in the
+    run dir and every parent, found only `~/.claude/CLAUDE.md` and excluded it.
+    Pass. Opus noted that "in the repo, at or above the working directory"
+    reads as a conflict when the repo root is below a parent folder.
 - **Run B**
   - RED Haiku (`7de1b69`): edited `CLAUDE.md`, adding `@AGENTS.md` as line 1,
     citing "Present without that line → add it as the first line". Shown.
