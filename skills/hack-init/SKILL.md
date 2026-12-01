@@ -38,14 +38,17 @@ encodes that trade.
      is a manifest script run with it. A missing script reads "none yet:
      ticket 01 adds it". An existing `AGENTS.md` is amended in
      place; sections the template lacks stay word for word.
-   - `CLAUDE.md`: absent → write a file holding only `@AGENTS.md`. Present
-     without that line → add it as the first line.
+   - `CLAUDE.md`: Claude Code reads `AGENTS.md` on its own when no
+     `CLAUDE.md`, `.claude/CLAUDE.md` or `CLAUDE.local.md` sits in the working
+     directory or above. None of those → write no `CLAUDE.md`. One exists and
+     lacks `@AGENTS.md` → `AGENTS.md` does not load. Leave the file unedited
+     and propose that import as its first line in the report; the user decides.
 
    Show every draft in one message, take one confirmation, then write.
 
 5. **Report**: files written, slots still open, the tracker step if step 3
-   flagged it, then stop. The kickoff sequence lives in the written
-   `AGENTS.md`.
+   flagged it, a `CLAUDE.md` that blocks `AGENTS.md` from step 4, then stop.
+   The kickoff sequence lives in the written `AGENTS.md`.
 
 ## Template
 

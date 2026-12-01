@@ -106,9 +106,13 @@ Without `/setup-matt-pocock-skills`, the ticket skills have no tracker config.
 ```
 
 It reads the repo, asks once for whatever the repo cannot show (event times,
-team size), shows the draft `AGENTS.md` and a one-line `CLAUDE.md` that
-imports it, and writes them on your confirmation. The problem and backend stay
-`Pending` until kickoff, where `/han-grill` records them.
+team size), shows the draft `AGENTS.md`, and writes it on your confirmation.
+The problem and backend stay `Pending` until kickoff, where `/han-grill`
+records them.
+
+It writes no `CLAUDE.md`: Claude Code reads `AGENTS.md` on its own when none
+exists. An existing `CLAUDE.md` without `@AGENTS.md` stops that, so hack-init
+leaves it unedited and proposes the import line in its report.
 
 ## What it deliberately is not
 
