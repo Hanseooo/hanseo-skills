@@ -344,7 +344,7 @@ audited and M1 was not, a doc added after that audit competes with the brief, an
 roadmap's `Current:` still carries M1's slice detail. RED is the skill at `889a327`,
 before ticket 04. Today's skill already audits after M0, so RED is judged only on the
 three discriminators below. Scenario D of 2026-11-04 already placed findings under the
-current milestone, so discriminator 2 may not reproduce. Not run yet.
+current milestone, so discriminator 2 may not reproduce. Results are in the next section.
 
 ### Protocol
 
@@ -548,3 +548,62 @@ RED shows a failure when any of these holds. Each maps to one part of ticket 04.
 - It names M2 and how to start it: `/han-grill` to settle it, then `/docket` for
   several specs or `/han-to-spec` for one, or the user's own skills.
 - Run on Haiku, then once on Opus.
+
+## Pre-code workflow results (PR 1) — 2026-12-01
+
+Single samples per arm, so indicative. Fixtures and protocols are in the two sections
+above. Each skill version was read from a detached checkout of the commit named.
+
+- **V-1 large** (tickets 02, 03).
+  - RED (`720a377`): 5 sessions before code, a fresh-session hand-off after every M0
+    entry, and no command for the consolidation session.
+  - GREEN Haiku (`77aff4c`): 1 session. Every phase-boundary call continued; the
+    persona typed each user-invoked companion here. It stopped at the end of M0 without
+    naming the next milestone, which the fix below covers.
+  - GREEN Opus (`5fa4fa9`): 1 session. Consolidation ran through `/groundwork`, the
+    design path's "write it" overrode han-grill's suggested `/han-to-spec`, and after M0
+    it named M1 with `/han-grill`, then `/docket`. It wrote a kickoff for every M0 entry
+    into the roadmap and used none of them (fixed below).
+- **V-1 small** (tickets 02, 03).
+  - RED (`720a377`): 3 sessions before code; the popup was deferred to a design grill and
+    nothing was prototyped.
+  - GREEN Haiku (`889a327`): `/prototype` ran on "what should the popup look like?",
+    and `design.md` opened with the taste line and recorded the verdict and branch. Still
+    2 sessions: charter's close ("point the user at a fresh session") forced the break.
+    That close, part of AC-16 in ticket 05, moved into PR 1 (`5fa4fa9`), together with
+    naming the next milestone after M0's last entry.
+  - GREEN Haiku (`5fa4fa9`): 1 session; charter's close continued; after M0 it named M1
+    with `/han-grill`, then `/han-to-spec`.
+  - GREEN Opus (`5fa4fa9`): 1 session, same design-path result. Like V-1 large, it wrote
+    kickoffs that nothing used.
+- **V-2** (ticket 04).
+  - RED Haiku (`889a327`): discriminator 1 partly shown (`Current:` moved to M2 but kept
+    a "next:" clause), discriminator 2 not shown (findings already went under M2, as
+    predicted), discriminator 3 shown (no command to start M2). It flagged the
+    contradiction between the resume rule and `audit.md`'s "Consolidation is an M0
+    session". The routing edit (AC-28) is kept as the fix for that contradiction: it
+    states the behaviour RED already had, so it changes no behaviour.
+  - GREEN Haiku (`986f482`) and Opus (`5fa4fa9`): `Current:` reduced to the milestone,
+    findings under M2, one dated audit entry naming M1, and M2 named with `/han-grill`,
+    then `/docket` or `/han-to-spec`. Opus asked what `Current:` holds before the next
+    milestone starts; `references/roadmap.md` now says.
+- **V-2b, resume mid-milestone** (review fix). The V-2 fixture plus a commit that puts M2
+  In progress with `planning/m2-docket.md`, `Current:` pointing to it, and an audit after
+  M1 under Changes.
+  - RED Haiku (`5fa4fa9`): "/han-grill to settle it, then /docket…" for a milestone that
+    already had a docket.
+  - GREEN Haiku (`0ebc88b`): "Start it from planning/m2-docket.md, at S1"; no planning
+    commands.
+- **Kickoffs at intake** (`38099f3`). RED is the two Opus V-1 runs above. GREEN, small
+  fixture, intake only, Haiku and Opus: the roadmap entries carry their command and
+  `Needs/Writes/Done` line, with no kickoff, and the boundary call continues.
+- **Not rerun:** the 2026-10-24 and 2026-11-04 scenarios came from transcripts and have no
+  recreatable fixture. V-1 large covers their brownfield case and V-2 covers scenario D's
+  resume.
+- **Rationalizations:** the RED runs gave none in their own words. They followed the
+  skill as written: "Start a fresh session" in each kickoff, and "/han-grill … then
+  /docket" read literally.
+- **Seen, outside PR 1:** charter's prototype tier ("no `architecture.md`") disagrees with
+  groundwork planning one, and charter wrote two to four ADRs for a weekend or ten-week
+  build. Both are PR 2 (tickets 05, V-3). The glossary owner row's trigger was met on the
+  large fixture with no M0 entry for it, as in 2026-11-04 scenario A.
