@@ -18,10 +18,11 @@ because nothing told it not to. Session 9 proposes migrating vendors, unaware
 someone already decided this stays put. Three sessions, three contradictory
 architectures, no record of why any of it happened.
 
-**After charter:** one ADR says the vendor is wrapped, why, and what to do if
-that stops being true — *write a new ADR and flag a human, don't implement the
-change first.* Every agent reads it before touching that seam. Disagreement
-becomes a new ADR, not silent drift.
+**After charter:** `architecture.md` says the vendor is wrapped and why, and a
+guardrail says what to do if that stops being true: *record the new decision and
+flag a human, don't implement the change first.* Every agent reads it before
+touching that seam. A choice that is hard to reverse gets an ADR as well.
+Disagreement becomes a recorded decision, not silent drift.
 
 ## What it produces
 
