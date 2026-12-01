@@ -9,12 +9,12 @@ Default path: `planning/roadmap.md`, beside docket's feature roadmaps.
 # Project roadmap
 
 Destination: [brief](../docs/brief.md). <one line>
-Current: M<n> — <what is in progress now>
+Current: M<n> — <link to its docket, or its single spec>
 
 ## M0 — Project foundations
 Status: In progress
-Sessions:
-- [ ] <Session name> — <commands to type> — <one-line kickoff, or "see below">
+Entries:
+- [ ] <Entry name> — <commands to type>
   Needs: <docs or decisions it reads>. Writes: <doc>. Done: <link once written>
 
 ## M1 — <usable outcome>
@@ -29,6 +29,7 @@ Evidence: <link once complete>
 
 ## Changes
 - <date>: <what moved and why>
+- <date>: audit after M<n>[, M<n>]: <findings and where they went, or none>
 ```
 
 ## Milestones
@@ -46,13 +47,17 @@ Evidence: <link once complete>
 - IDs: `M` for milestones, `P` for project rules (in the brief) and `G` for
   technical rules (in `AGENTS.md`). Decisions are ADRs. Dockets keep their own D, RS and J IDs inside their files.
 - Each level holds status for its own children only: the roadmap tracks
-  milestones, dockets track slices, the tracker tracks tickets. `Current:`
-  moves when the next milestone starts.
+  milestones, dockets track slices, the tracker tracks tickets. `Status:` is
+  one of the four values above, and `Current:` holds only the milestone and
+  its link (M0 has none); read slice and ticket progress from the docket or
+  tracker. `Current:` names the current milestone, the first not Complete;
+  when it has no docket or spec yet, the link slot says so.
 
 ## M0 kickoff prompts
 
-Each M0 session starts in a fresh session, so its kickoff carries what that
-session needs:
+An M0 entry handed off at a phase boundary (`SKILL.md`) starts without this
+session's context, so the hand-off gives a kickoff carrying what that session
+needs. Write it at the hand-off, not into the roadmap at intake:
 
 - what to read first (the brief, this roadmap, relevant existing docs)
 - what to settle, as topics, never pre-made answers
@@ -60,5 +65,5 @@ session needs:
 - what to update afterwards: this M0 entry, and a `Read when` line in `AGENTS.md`
   for the new doc
 
-M0 is complete when every session is done or the user drops it; no M0 entry
+M0 is complete when every entry is done or the user drops it; no M0 entry
 waits on a build milestone. The roadmap keeps it as history.

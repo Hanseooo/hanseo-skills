@@ -4,7 +4,8 @@
 
 Set up the docs an agent needs to build a software project well, or fill the
 gaps in an existing repo's. It writes a project brief, a project roadmap and
-`AGENTS.md`, and plans architecture and design as their own focused sessions.
+`AGENTS.md`, and plans architecture and design as M0 entries that it works
+through in the same session unless one needs a hand-off.
 
 ## Where this sits
 
@@ -17,6 +18,7 @@ the rest:
 - a large milestone's slices → `/docket`
 - slice specs → `/han-to-spec` or your spec skill
 - design and brief interviews → `/han-grill` or your grilling skill
+- design questions that need a runnable answer → `/prototype`
 - the glossary → domain-modeling
 
 It works without them: a missing companion shows up in the roadmap as "needs
@@ -49,13 +51,16 @@ answers it: where the project is going, in what order, how to run it, how it is
 built, how the UI behaves. Every other doc links to the owner. A master spec has
 no question left to answer, so it never gets written.
 
-**Deep docs get their own sessions.** Intake writes only the brief, the roadmap
+**Deep docs get their own phase.** Intake writes only the brief, the roadmap
 and `AGENTS.md`. Architecture, design and any doc consolidation become entries
-in milestone M0 of the roadmap. Each one runs in a fresh session with a
-kickoff prompt, so each topic gets full attention, and M0 completes like any
-other milestone instead of leaving a setup file behind. A project with no code
-runs `/project-init` during its first build milestone, once the first slice
-leaves a working check loop, so M0 never waits on code.
+in milestone M0 of the roadmap, and M0 completes like any other milestone
+instead of leaving a setup file behind. At each phase boundary groundwork keeps
+going in the same session, and hands off only for a reason it states. This
+follows the phase-boundary tree in
+[Matt Pocock's `ask-matt`](https://github.com/mattpocock/skills), where
+continuing is the option to rule out first. A
+project with no code runs `/project-init` during its first build milestone, once
+the first slice leaves a working check loop, so M0 never waits on code.
 
 **Docs stay tied to the code.** Commands come from `/project-init`, which records
 only what the scripts and CI show or you tell it. Versions and file lists stay in config. A doc that contradicts
@@ -113,8 +118,9 @@ Update later with `git pull` (or re-run `npx skills add`).
 Companions, all optional: `/project-init` (commands and testing contract),
 `/charter` (architecture), `/docket` (milestone
 breakdown), `/han-grill` or another grilling skill (design and brief
-interviews), domain-modeling (glossary). Without a grilling skill, the design
-session stops at its agenda.
+interviews), `/prototype` (design questions that need a runnable answer),
+domain-modeling (glossary). Without a grilling skill, the design session stops
+at its agenda.
 
 ## Use
 
@@ -139,13 +145,15 @@ session stops at its agenda.
 Intake reads the repo, settles the destination with you, and says which docs
 the project needs and why. In an existing repo it first audits each doc as
 present, stale, competing, unrouted or missing. You see every draft in one
-message before anything is written. It ends by naming M0's first session and
-the commands to start it. Run `/groundwork` again later and it resumes M0
-instead of starting over, or re-runs the audit once M0 is complete.
+message before anything is written. It then continues into M0's first entry,
+or names the command to start it when it hands off. Run `/groundwork` again
+later and it resumes M0 instead of starting over. Run it again after a
+milestone completes and it re-runs the audit, files what you accept under the
+current milestone, and names the command that starts the next one.
 
-On a new project the usual order is `/groundwork`, `/charter` in a fresh session,
-the first build slice, then `/project-init`. groundwork schedules charter and you
-can decline it.
+On a new project the usual order is `/groundwork`, `/charter`, the first build
+slice, then `/project-init`. groundwork schedules charter and you can decline
+it.
 
 ## FAQ
 
@@ -153,7 +161,7 @@ can decline it.
 
 charter owns architecture, ADRs and the operating contract, and refuses to
 scaffold. groundwork owns the brief, the project roadmap and `AGENTS.md`'s
-routing, and schedules charter as an M0 session. Need only the decision layer?
+routing, and schedules charter as an M0 entry. Need only the decision layer?
 Run charter alone.
 
 ### How is this different from `setup-matt-pocock-skills`?
@@ -173,7 +181,8 @@ cross-cutting rules become `P-` rules in the brief or `G-` lines in `AGENTS.md`.
 
 - A code scaffolder: no folders, boilerplate or config files.
 - A spec or ticket writer.
-- A doc migrator: changing a repo's layout is an M0 session you choose.
+- A doc migrator: changing a repo's layout is an entry you choose under the
+  current milestone.
 - Background automation: docs stay current through the event table, read by
   whichever session is working.
 
