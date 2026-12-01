@@ -68,6 +68,7 @@ global rules, never a copy of those rules.
 | When | Update |
 |---|---|
 | A slice's checks pass and review is done | Its docket or spec status |
+| The first build slice leaves a working check loop and no repo contract exists | Run `/project-init` before the next slice |
 | A milestone's last slice completes | Roadmap: milestone Complete with evidence, move `Current:` |
 | A decision is hard to reverse, surprising without context and a real tradeoff | A new ADR; supersede accepted ones, never edit them |
 | Any other decision | The spec or doc that owns it |
@@ -76,5 +77,5 @@ global rules, never a copy of those rules.
 ```
 
 Drop rows only for docs the project will not have: a doc an M0 session or the
-roadmap plans keeps its row. An existing table keeps its rows,
-and `/project-init` leaves them as they are.
+roadmap plans keeps its row. Code at intake → drop the `/project-init` row.
+An existing table keeps its rows, and `/project-init` leaves them as they are.

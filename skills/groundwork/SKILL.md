@@ -19,11 +19,7 @@ each **phase boundary** (below).
   docs, intake starts with the audit in [references/audit.md](references/audit.md).
 - `/groundwork design` → the design path in
   [references/design.md](references/design.md).
-- A project roadmap with an M0 milestone already exists → **resume**: reconcile
-  M0 against what is on disk, mark finished sessions with links, name the next
-  one. Update that roadmap; one roadmap per project. M0 complete → run the audit
-  and report its findings. M0 stays closed as history; accepted findings go under
-  the current milestone.
+- A project roadmap with an M0 milestone already exists → **resume**, below.
 
 ## Owners
 
@@ -99,7 +95,8 @@ entry is one phase with a kickoff prompt (shape in
   (`/han-grill`) on the agenda it lists, then "write it", all in one session.
 - **Brief**, when intake could not name a destination → the grilling skill,
   then `/groundwork` again to write the brief.
-- **Consolidation**, when the audit finds docs competing for one owner row.
+- **Consolidation** → `/groundwork`, which resumes and runs it, when the
+  audit finds docs competing for one owner row.
 - **Repo contract** → `/project-init`: commands, tooling, testing contract
   and invariants. Code exists → first in M0. No code yet → it goes on the first
   build milestone instead: the first slice leaves a working check loop, and
@@ -123,3 +120,20 @@ Continuing keeps this session's reasoning as a primary source; a hand-off
 passes on a summary. A hand-off names the next entry's exact command, in the
 form its tool uses, and gives its kickoff. Either way, a finished entry is
 marked done with its link.
+
+## Resume
+
+Update the existing project roadmap; one roadmap per project. The **current
+milestone** is the first one not Complete.
+
+1. **Reconcile** the roadmap with what is on disk: mark finished M0 sessions
+   with their links, and name the next one.
+2. **Audit.** Any milestone Complete with no audit under Changes → run the
+   audit once for all of them, and record it under Changes with the date and
+   the milestones it covers. M0 stays closed as history: accepted findings,
+   consolidation and layout moves become entries under the current milestone.
+3. **Next milestone.** Once M0 is complete, name the current milestone and how
+   to start it: `/han-grill` to settle it, then `/docket` when it needs several
+   specs or `/han-to-spec` when one will do, or the user's own skills. The last
+   milestone is Complete → say the brief's done is reached, or ask what comes
+   next.

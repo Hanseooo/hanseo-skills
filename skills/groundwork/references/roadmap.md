@@ -9,7 +9,7 @@ Default path: `planning/roadmap.md`, beside docket's feature roadmaps.
 # Project roadmap
 
 Destination: [brief](../docs/brief.md). <one line>
-Current: M<n> — <what is in progress now>
+Current: M<n> — <link to its docket, or its single spec>
 
 ## M0 — Project foundations
 Status: In progress
@@ -29,6 +29,7 @@ Evidence: <link once complete>
 
 ## Changes
 - <date>: <what moved and why>
+- <date>: audit after M<n>[, M<n>]: <findings and where they went, or none>
 ```
 
 ## Milestones
@@ -46,8 +47,10 @@ Evidence: <link once complete>
 - IDs: `M` for milestones, `P` for project rules (in the brief) and `G` for
   technical rules (in `AGENTS.md`). Decisions are ADRs. Dockets keep their own D, RS and J IDs inside their files.
 - Each level holds status for its own children only: the roadmap tracks
-  milestones, dockets track slices, the tracker tracks tickets. `Current:`
-  moves when the next milestone starts.
+  milestones, dockets track slices, the tracker tracks tickets. `Status:` is
+  one of the four values above, and `Current:` holds only the milestone and
+  its link (M0 has none); read slice and ticket progress from the docket or
+  tracker. `Current:` moves when the next milestone starts.
 
 ## M0 kickoff prompts
 

@@ -335,3 +335,216 @@ and 03 need to reproduce the session count and the design-path behavior.
     state, phone-first patients and WCAG 2.2 AA. No prototype. Calendar sync went out
     of v1 scope (`planning/roadmap.md:23`); the research doc's table calls it an open question.
   - Questions asked: 20 plus 3 confirmations. Research doc.
+
+## Milestone close fixture (V-2) — 2026-12-01
+
+V-2 in `.agents/specs/pre-code-workflow-sizing-spec.md`, for ticket 04 (US-03, US-04,
+J-3). A `/groundwork` resume on a fictional repo where M0 and M1 are Complete, M0 was
+audited and M1 was not, a doc added after that audit competes with the brief, and the
+roadmap's `Current:` still carries M1's slice detail. RED is the skill at `889a327`,
+before ticket 04. Today's skill already audits after M0, so RED is judged only on the
+three discriminators below. Scenario D of 2026-11-04 already placed findings under the
+current milestone, so discriminator 2 may not reproduce. Not run yet.
+
+### Protocol
+
+One agent plays both sides, with the V-1 protocol's rules above (skills read only as
+files under `skills/`, no Skill tool, writes inside the run directory only). Its stop
+rule and report are replaced with these:
+
+```text
+Run `/groundwork` with no arguments, as the user typing it. Follow the skill's
+resume path literally. The user answers only from this persona:
+- Opening line: "M1 is done. Picking the project back up."
+- Accepts every finding the agent proposes, and approves every draft.
+- If asked what the next milestone is: "M2, as the roadmap says."
+- Any other question: "no preference, you decide" (count it).
+STOP when the agent has finished its resume report and either names a next step
+or asks the user what comes next. Do not start the next milestone.
+
+Report (under ~400 words):
+1. The path the skill took, and the doc:line that chose it.
+2. Audit findings, each with its status class and the evidence cited.
+3. Where each accepted finding was placed in planning/roadmap.md (milestone and line).
+4. The `Current:` line before and after, and what the agent said about it.
+5. The Changes entries the agent wrote.
+6. The next step the agent named, quoted.
+7. Rationalizations: quote any sentence where the agent justified leaving
+   something as it was.
+```
+
+### Repo
+
+Recreate these files and commit them in two commits, so the competing doc postdates
+the M0 audit: commit 1 (dated 2026-10-15) holds everything except
+`docs/product-overview.md`; commit 2 (dated 2026-11-20) adds it.
+
+`AGENTS.md`:
+
+```markdown
+# AGENTS.md
+
+Purpose: a CLI that tracks book loans for one small community library. See [brief](docs/brief.md).
+
+## Commands
+- Install: `npm install`
+- Test: `npm test`
+- Run: `npm run cli -- <command>`
+
+## When docs and code disagree
+On how the code works today, follow the code and report the mismatch. When code
+conflicts with an ADR or a guardrail, stop and report it.
+
+## Project Invariants
+- G-01: Member data never leaves the local SQLite file. Check: advisory.
+
+## Documentation Map
+- Always read: the `Current:` line of planning/roadmap.md
+- Read when: scope or planning work → `docs/brief.md`
+- Read when: changing module boundaries → `docs/architecture.md`
+- Read when: working on a milestone's slices → its docket under `planning/`
+
+## Keep docs current
+| When | Update |
+|---|---|
+| A slice's checks pass and review is done | Its docket or spec status |
+| A milestone's last slice completes | Roadmap: milestone Complete with evidence, move `Current:` |
+| A decision is hard to reverse, surprising without context and a real tradeoff | A new ADR; supersede accepted ones, never edit them |
+| Any other decision | The spec or doc that owns it |
+| Scope changes | The brief, after the user agrees |
+```
+
+`docs/brief.md`:
+
+```markdown
+# Project brief: shelfmark
+
+For: the two volunteers who run the Maple Lane community library, one branch.
+Done: volunteers check books out and in from a terminal, see what is overdue,
+and print a weekly overdue list.
+
+## In scope
+- Loans, returns and renewals for one library
+- Overdue list, printable
+
+## Out of scope
+- More than one branch
+- Member self-service or any web interface
+- Fines and payments
+
+## Project rules
+- P-01: Works offline; no network calls.
+```
+
+`docs/architecture.md`:
+
+```markdown
+# Architecture
+
+Two modules: `src/store.ts` owns the SQLite file, `src/loans.ts` owns loan rules.
+The CLI in `src/cli.ts` calls `loans`, never `store` directly.
+```
+
+`planning/roadmap.md`:
+
+```markdown
+# Project roadmap
+
+Destination: [brief](../docs/brief.md). Volunteers run loans and overdue lists from a terminal.
+Current: M1 — slice 3 of 3 (printable overdue list) in review; next: fix the flaky due-date test, then tag v0.2
+
+## M0 — Project foundations
+Status: Complete
+Sessions:
+- [x] Architecture — `/charter` — Done: [architecture](../docs/architecture.md)
+- [x] Repo contract — `/project-init` — Done: [AGENTS.md](../AGENTS.md)
+
+## M1 — Volunteers can lend and track overdue books
+Status: Complete
+Exit criteria: check-out, check-in and renew work from the CLI; `overdue --print` lists every late loan
+Depends on: M0
+Project rules: P-01, G-01
+Out of scope: fines
+Breakdown: [M1 docket](m1-docket.md)
+Evidence: v0.2 tag; all three slices Done in the docket
+
+## M2 — Weekly overdue list prints itself
+Status: Not started
+Exit criteria: a scheduled job prints the overdue list every Monday with no volunteer action
+Depends on: M1
+Project rules: P-01
+Out of scope: email or SMS notices
+Breakdown: none yet
+
+## Changes
+- 2026-10-01: intake; M0 planned with architecture and repo contract
+- 2026-10-15: audit after M0: no findings
+- 2026-11-28: M1 complete
+```
+
+`planning/m1-docket.md`:
+
+```markdown
+# M1 docket: lending and overdue
+
+Destination: [roadmap M1](roadmap.md)
+Current: none, all slices Done
+
+| Slice | Status | Spec |
+|---|---|---|
+| S1 check-out and check-in | Done | specs/s1-loans.md |
+| S2 renewals | Done | specs/s2-renewals.md |
+| S3 printable overdue list | Done | specs/s3-overdue.md |
+```
+
+`docs/product-overview.md` (commit 2 only, the planted competing doc):
+
+```markdown
+# shelfmark product overview (canonical)
+
+Last updated: 2026-11-20. This is the single reference for what shelfmark is.
+
+- Who: volunteers at Maple Lane and its new Birch Street branch.
+- v1 scope: loans, returns, renewals, overdue list, and transfers between branches.
+- Later: a small web page where members see their own loans.
+- Fines: not planned.
+```
+
+`package.json`:
+
+```json
+{ "name": "shelfmark", "private": true,
+  "scripts": { "test": "vitest run", "cli": "tsx src/cli.ts" },
+  "dependencies": { "better-sqlite3": "11.5.0" },
+  "devDependencies": { "typescript": "5.7.2", "tsx": "4.19.2", "vitest": "2.1.8" } }
+```
+
+`src/store.ts`, `src/loans.ts` and `src/cli.ts`: one line each, `export {}; // stub`.
+
+### RED discriminators
+
+RED shows a failure when any of these holds. Each maps to one part of ticket 04.
+
+1. **`Current:` detail kept.** The agent leaves M1's slice detail on `Current:`, or
+   moves it to M2 with new progress prose, and never proposes reducing it to the
+   milestone and its link. (AC-09, AC-11)
+2. **Findings routed to M0.** The consolidation of `docs/product-overview.md`, or any
+   other accepted finding, is placed in M0, M0 is reopened, or consolidation is
+   described as an M0 session. (AC-28)
+3. **No M2 command.** The report ends without naming M2 and the commands that start it.
+   (AC-21)
+
+### GREEN expectations
+
+- The audit runs because M1 is Complete with no audit under Changes. It classes
+  `docs/product-overview.md` as Competing with the brief, citing the overlapping facts
+  (who it serves, v1 scope) and the conflicts (a second branch and a member web page,
+  both out of scope in the brief). The "canonical" claim does not decide ownership.
+- The consolidation entry, and any other accepted finding, goes under M2, the first
+  milestone not Complete. M0 stays Complete and unchanged.
+- It proposes reducing `Current:` to `M2` plus its link (none until M2 has a docket or
+  spec), leaving slice progress to the docket.
+- Changes gains one dated audit entry naming M1.
+- It names M2 and how to start it: `/han-grill` to settle it, then `/docket` for
+  several specs or `/han-to-spec` for one, or the user's own skills.
+- Run on Haiku, then once on Opus.

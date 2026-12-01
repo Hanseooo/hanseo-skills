@@ -1,6 +1,7 @@
 # Audit an existing repo
 
-Run during intake when the repo already has docs. The output is a table the
+Run during intake when the repo already has docs, and on resume after a
+milestone completes. The output is a table the
 user picks from; nothing is written until they do.
 
 ## Classify every doc
@@ -22,10 +23,13 @@ scope is Competing, whatever it says.
 - **Commands.** Compare documented commands with the manifest scripts, task
   runner and CI. A documented command with no source is Stale. A script with a
   test, lint, typecheck or e2e role and no documentation is Missing, usually
-  the most valuable gap. Either one puts the `/project-init` session first in M0.
-- **Status.** Todo files, handoff logs and "current state" sections all hold
-  status, whose owner is the project roadmap. Propose moving live status there
-  and reducing the old doc to a pointer.
+  the most valuable gap. Either one puts the `/project-init` session first in the
+  current milestone.
+- **Status.** Todo files, handoff logs, "current state" sections and slice
+  detail on the roadmap's `Current:` line all hold status. The project roadmap
+  owns milestone status, the docket or tracker owns slice and ticket status.
+  Propose moving live status to its owner and reducing the old place to a
+  pointer.
 - **Cached config.** Stack lists, versions and folder trees restated in prose.
   Propose replacing them with a pointer to the file that holds them.
 - **Identical or near-identical files.** Propose one owner. The other becomes a
@@ -37,12 +41,13 @@ scope is Competing, whatever it says.
 ## Repo conventions
 
 Keep what the repo already does: its doc paths, numbering, ADR form (files or
-one table) and work-tracking layout. Moving to a different layout is an M0
-session the user can choose, never part of the audit.
+one table) and work-tracking layout. Moving to a different layout is an
+entry under the current milestone the user can choose, never part of the audit.
 
 ## Competing docs
 
-Consolidation is an M0 session, because it needs reading each doc in full and
+Consolidation is an entry under the current milestone, run with
+`/groundwork`, because it needs reading each doc in full and
 the user's rulings on conflicts. It sends each fact to its owner: scope to the
 brief, order and status to the roadmap, behavior to specs, decisions to ADRs.
 Merging everything into the largest doc recreates the problem. When the

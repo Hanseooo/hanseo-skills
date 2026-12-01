@@ -147,8 +147,9 @@ the project needs and why. In an existing repo it first audits each doc as
 present, stale, competing, unrouted or missing. You see every draft in one
 message before anything is written. It then continues into M0's first entry,
 or names the command to start it when it hands off. Run `/groundwork` again
-later and it resumes M0 instead of starting over, or re-runs the audit once M0
-is complete.
+later and it resumes M0 instead of starting over. Each time a milestone
+completes, it re-runs the audit, files what you accept under the current
+milestone, and names the command that starts the next one.
 
 On a new project the usual order is `/groundwork`, `/charter`, the first build
 slice, then `/project-init`. groundwork schedules charter and you can decline
@@ -180,7 +181,8 @@ cross-cutting rules become `P-` rules in the brief or `G-` lines in `AGENTS.md`.
 
 - A code scaffolder: no folders, boilerplate or config files.
 - A spec or ticket writer.
-- A doc migrator: changing a repo's layout is an M0 session you choose.
+- A doc migrator: changing a repo's layout is an entry you choose under the
+  current milestone.
 - Background automation: docs stay current through the event table, read by
   whichever session is working.
 
