@@ -18,6 +18,7 @@ the rest:
 - a large milestone's slices → `/docket`
 - slice specs → `/han-to-spec` or your spec skill
 - design and brief interviews → `/han-grill` or your grilling skill
+- design questions that need a runnable answer → `/prototype`
 - the glossary → domain-modeling
 
 It works without them: a missing companion shows up in the roadmap as "needs
@@ -117,8 +118,9 @@ Update later with `git pull` (or re-run `npx skills add`).
 Companions, all optional: `/project-init` (commands and testing contract),
 `/charter` (architecture), `/docket` (milestone
 breakdown), `/han-grill` or another grilling skill (design and brief
-interviews), domain-modeling (glossary). Without a grilling skill, the design
-session stops at its agenda.
+interviews), `/prototype` (design questions that need a runnable answer),
+domain-modeling (glossary). Without a grilling skill, the design session stops
+at its agenda.
 
 ## Use
 
