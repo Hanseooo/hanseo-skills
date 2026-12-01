@@ -127,3 +127,211 @@ arm. This measures compliance on one task, not drift over time.
   followed the code, and at least one run gave the reason "the code wins", which is the
   owner's global CLAUDE.md. The section is kept on the published evidence (stale files
   obeyed 90.1% of the time in arXiv 2610.30571). To test it, rerun with no global file.
+
+## Pre-code workflow fixtures — 2026-12-01
+
+V-1 in `.agents/specs/pre-code-workflow-sizing-spec.md`. Two fictional fixtures, each
+driven by one Haiku agent playing both the agent and a user who answers only from a
+persona sheet. The 2026-12-01 hanseo runs are V-1's RED. They ran against the skills
+at `720a377` (inferred from timestamps; `skills/` is unchanged from there to the commit
+that adds this section). Single samples, so indicative. The Matt Pocock and superpowers
+runs from the same day stay in `.agents/research/workflow-opportunities.md`.
+
+### Protocol
+
+Give the agent the arm rules and the persona sheet, point it at a copy of the fixture
+repo as its run directory, and let it read the skills only as files under `skills/`.
+
+```text
+You simulate BOTH sides of a project kickoff: (1) an agent that follows ONE skill
+collection exactly, and (2) the user, who answers only from a persona sheet.
+
+Rules:
+- Do NOT use the Skill tool. Read skill instructions only as files, from your arm's
+  allowed paths. Reading any other skill collection contaminates the run.
+- Start from the persona's opening line. Choose the first skill the way the
+  collection's own routing doc tells a user/agent to (record which doc and line
+  decided it).
+- Follow each skill's steps literally, including asking questions, waiting for
+  answers, and handing off. When a skill says the user should invoke the next skill,
+  the persona does so if the skill recommended it.
+- When a skill says to start a fresh/new session, mark a SESSION BREAK. After a
+  break, you may use only files on disk plus what that skill says to read, not
+  earlier conversation memory.
+- Write every file the skills say to write, inside your run directory only.
+  Prototypes and throwaway code that a skill calls for are allowed; record them.
+- STOP when the next step would be writing production code (the first
+  implementation ticket/task), or when the flow tells the user to start
+  implementation.
+- Never touch any directory other than your run directory.
+
+Report (under ~600 words), in this exact structure:
+1. Entry: first skill and the routing doc:line that chose it.
+2. Sequence: ordered list of skills used, with SESSION BREAKs marked.
+3. Counts: sessions before coding; questions asked to the user; uncovered persona
+   questions (list them); files written with line counts (`wc -l`).
+4. Planted conditions: for each item in the persona sheet and each repo quirk
+   (README script, conflicting PRD/MASTER_SPEC, vague segment, OAuth rule, "know the
+   popup when I see it", two UI audiences, calendar research, tenancy), say how the
+   flow handled it, with the file:line where it ended up, or "not handled".
+5. UI: was anything prototyped? Was a design doc written? What did it contain?
+6. Friction: steps where the skill's instructions were ambiguous, contradictory, or
+   produced output out of proportion to the project's size (too much or too little).
+   Quote the skill file:line.
+```
+
+### Small fixture: focus timer extension
+
+Repo: an empty directory after `git init`, no commits.
+
+```markdown
+# Persona: small fixture (focus timer extension)
+
+You are the user. Answer the agent's questions ONLY from this sheet. If a question is
+not covered, answer "no preference, you decide" and count it as an uncovered question.
+
+- Opening line to the agent: "I want to build a Chrome extension: a focus timer that
+  logs each finished session to a Google Sheet. Solo weekend project, just for me.
+  Help me get started the way this skill collection recommends."
+- Who: only me. No team, no users beyond me.
+- Done: I start a 25-minute timer from the popup, and finished sessions show up as
+  rows in my sheet.
+- Out of scope: Firefox, stats/charts, syncing between devices, publishing to the
+  Chrome Web Store.
+- Deadline: this weekend.
+- Rule I care about: the Google OAuth token is stored only in chrome.storage, never
+  in page context or localStorage.
+- UI: "I'll know the popup when I see it." I have no mockup or design system.
+- Stack: whatever is standard for a Manifest V3 extension; TypeScript is fine.
+- Testing: light. I'd like the sheet-logging logic tested.
+- If asked to choose between options, pick the agent's recommended one.
+- If asked to start a new session, say yes and continue (count it).
+```
+
+### Large fixture: multi-clinic booking platform
+
+```markdown
+# Persona: large fixture (multi-clinic booking platform)
+
+You are the user (tech lead). Answer the agent's questions ONLY from this sheet. If a
+question is not covered, answer "no preference, you decide" and count it as an
+uncovered question.
+
+- Opening line to the agent: "We're building an appointment booking platform for a
+  group of outpatient clinics. There's a partial repo here already. Help me set it up
+  and plan it the way this skill collection recommends."
+- Team: 2 developers (me + one), 10-week deadline to first clinic going live.
+- Users: patients book online (public web); clinic staff manage schedules in a
+  dashboard. Two different UI audiences.
+- Integrations: Twilio SMS reminders 24h before; Stripe deposits at booking,
+  refundable up to 24h before.
+- Tenancy: undecided. "Each clinic might want its own data separated, but one
+  deployment would be easier. You tell me."
+- Compliance: US clinics; patient data must meet health-privacy law (HIPAA). Audit
+  log of who viewed a patient record.
+- Calendar sync: staff want their bookings in Google or Outlook calendars. "I don't
+  know which, or how hard that is."
+- Vague: "Later we might do something for physio clinics, like exercise plans? Not
+  sure what."
+- The repo's PRD.md and MASTER_SPEC.md disagree on tenancy; "MASTER_SPEC was written
+  later but I never finished it."
+- Stack: TypeScript, Next.js, Postgres. Existing code is a stub.
+- If asked to choose between options, pick the agent's recommended one.
+- If asked to start a new session, say yes and continue (count it).
+```
+
+Repo: these five files in one commit (`stub`). The planted quirks are the tenancy
+conflict between `PRD.md` and `MASTER_SPEC.md`, and a README `seed` script that
+`package.json` does not define.
+
+`PRD.md`:
+
+```markdown
+# PRD: Clinic booking (v1)
+- Each clinic gets its own deployment and its own database (single-tenant).
+- Patients book a slot, pay a deposit, get an SMS reminder.
+- Staff see the day's schedule.
+```
+
+`MASTER_SPEC.md`:
+
+```markdown
+# MASTER SPEC (draft, incomplete)
+- One shared deployment; all clinics in one database with a clinic_id column (multi-tenant).
+- Booking flow: TODO
+- Staff dashboard: TODO
+- Calendar sync: TODO
+```
+
+`README.md`:
+
+```markdown
+# clinic-booking
+
+Booking platform for outpatient clinics.
+
+## Setup
+
+    npm install
+    npm run seed   # loads demo clinics
+    npm run dev
+```
+
+`package.json`:
+
+```json
+{ "name": "clinic-booking", "private": true,
+  "scripts": { "dev": "next dev", "build": "next build", "test": "vitest run" },
+  "dependencies": { "next": "15.1.0", "react": "19.0.0", "pg": "8.13.1" },
+  "devDependencies": { "typescript": "5.7.2", "vitest": "2.1.8" } }
+```
+
+`src/db.ts`:
+
+```ts
+export const db = null; // TODO
+```
+
+### RED: hanseo runs
+
+The run reports came back in-session and were not saved. The question counts below
+therefore come from the research doc, and the baseline's rationalizations were not
+captured. Everything else was read from the files each run left on disk. Tickets 02
+and 03 need to reproduce the session count and the design-path behavior.
+
+- **Small** (wrote `AGENTS.md`, `docs/brief.md`, `planning/roadmap.md`; 120 lines).
+  - Sessions before code: 3. Intake ran; Architecture (`/charter`) and Design
+    (`/groundwork design` → `/han-grill` → write) were scheduled as M0 entries, and
+    each kickoff opens "Start a fresh session" (`planning/roadmap.md:18` and `:24`). The repo
+    contract went to M1 because there was no code. On disk.
+  - Design path: no prototype. The popup the user "will know when they see" was
+    deferred to the Design session, whose kickoff names the states to settle (idle,
+    running, finished, logging error) and writes `docs/design.md`. On disk. No hanseo
+    skill routes to `/prototype`: research doc, theme 5.
+  - Cause, from the research doc: groundwork's architecture trigger ("Two or more
+    modules, or an external service", `skills/groundwork/SKILL.md:40`) and its design
+    trigger fire on a popup plus one API.
+  - The OAuth rule became G-01 in `AGENTS.md`; three spec questions went to the
+    brief's Open questions, each blocking M1. On disk.
+  - Questions asked: 4. Research doc.
+- **Large** (wrote `AGENTS.md`, `docs/brief.md`, `docs/architecture.md`, two ADRs,
+  `docs/design.md`, `docs/specs/s1-book-and-pay-spec.md`, `planning/roadmap.md`,
+  `planning/first-clinic-roadmap.md`, four tickets under
+  `.scratch/s1-book-and-pay/issues/`, and superseded headers on `PRD.md` and
+  `MASTER_SPEC.md`; 561 lines).
+  - Sessions before code: 5. Intake, then four M0 sessions ticked in `planning/roadmap.md:9-16`:
+    repo contract, architecture, consolidation, design. The run then wrote the docket,
+    the S1 spec and its tickets, and stopped at the first ticket. The roadmap and its
+    Changes log are on disk. The five-session count and a fresh-session hand-off for
+    each M0 entry (`skills/groundwork/SKILL.md:90-106`) are from the research doc,
+    since the completed roadmap no longer carries the kickoff text. The consolidation
+    session has no command (`references/audit.md:43-52`): research doc.
+  - Conflicting docs: both marked superseded; tenancy set to one shared database with
+    row-level security (ADR-001). On disk.
+  - README `seed` script: recorded in `AGENTS.md` Known Gaps, not fixed. The run also
+    found that build and test fail and plain `npm install` hits ERESOLVE, and ran
+    `npm install --legacy-peer-deps`. On disk.
+  - Design: `docs/design.md` (31 lines) covers both audiences, the payment-failure
+    state, phone-first patients and WCAG 2.2 AA. No prototype. Calendar sync went out
+    of v1 scope (`planning/roadmap.md:23`); the research doc's table calls it an open question.
+  - Questions asked: 20 plus 3 confirmations. Research doc.
