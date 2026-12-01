@@ -1,6 +1,6 @@
 <!--
 Template notes (do not copy into output):
-- Skip this artifact entirely at the prototype tier.
+- As long as the project needs.
 - If an architecture doc already exists, amend it — never generate a second one.
 - Every row in "Abstraction layers" MUST have a volatility reason. No reason = the
   layer moves to "Deliberately not abstracted" or gets cut.

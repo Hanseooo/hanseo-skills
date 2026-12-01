@@ -5,14 +5,8 @@ never re-ask what a doc answers; confirm the inference instead ("Your PRD implie
 X — locking that in, correct?"). Batch closely related questions via multi-select
 where safe.
 
-**Budget by dial:** prototype ≤3 questions, product ≤6, platform ≤10. When the
-budget runs out, propose defaults for the remaining gaps instead of asking.
-
-## The dial (always first, one question)
-"Is this a throwaway prototype, a real product, or a long-lived platform?"
-- prototype → half-page contract + 2–3 ADRs, no architecture.md
-- product → all three artifacts, lean
-- platform → full treatment
+No fixed question count: the gaps decide the length. When the user wants to
+move fast, propose defaults for the remaining gaps instead of asking.
 
 ## Change scenarios (core bank — pick per gap)
 Volatility determines where abstraction belongs, so target it directly:

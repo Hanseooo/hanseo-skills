@@ -1,8 +1,6 @@
 <!--
 Template notes (do not copy into output):
-- Tier scaling: prototype → half a page, guardrails + conflict clause only, no
-  architecture.md references; product → the full template, lean; platform → full
-  template plus any project-specific sections the interview surfaced.
+- As long as the project needs. Reference architecture.md only if it exists.
 - If a CLAUDE.md already exists: add/update ONLY a clearly delimited charter section
   (between the markers below); leave everything else untouched.
 - Wording must stay tool-agnostic (say "agent", not the name of any product).

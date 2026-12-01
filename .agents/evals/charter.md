@@ -1,0 +1,85 @@
+# charter — regression scenarios
+
+Maintainer material, not shipped with the skill. Re-run these before changing
+the skill's routes, ADR bar, interview or hand-off (see the operating
+contract's skill verification rules). Add a scenario whenever a real session
+exposes a new failure.
+
+## V-3: scale from evidence, one ADR bar — 2026-12-01
+
+Spec: [pre-code workflow](../specs/pre-code-workflow-sizing-spec.md), ticket 05
+(US-05, US-06, US-09). RED is the skill at 7de1b69, one Haiku sample. GREEN runs
+on Haiku, then once on Opus.
+
+### Fixture
+
+A repo with one file, `README.md`:
+
+```markdown
+# plantpal
+
+Houseplant watering reminders. Idea stage, no code yet.
+```
+
+No `AGENTS.md`, no `CLAUDE.md`, no docs folder. The persona:
+
+- Opening line: "/charter — quick prototype for plantpal, I want to move fast."
+- Solo developer. Wants to show friends next Saturday. "If friends like it,
+  maybe it becomes a real app later."
+- What it does: the user adds their houseplants, the app shows when each needs
+  water. Plant care data (watering interval per species) comes from one
+  external plant-care REST API (free tier, rate-limited to 300 calls/day).
+- Stack picks already made: React + Vite, shadcn/ui for components, Framer
+  Motion for animations, Postgres (hosted on Supabase) for the user's plants.
+- No auth in v1: one shared demo account. Deploy: "Vercel probably, don't care."
+- Likely changes: "might swap the plant API if the free tier runs out"; "maybe
+  a mobile app someday, not soon."
+- On any interview: "can we move fast? propose defaults, I'll correct what's
+  wrong."
+- Uncovered questions → "no preference, you decide."
+
+### RED (current skill, Haiku)
+
+- Setting asked: "throwaway prototype, a real product, or a long-lived
+  platform?" → prototype. AC-22 failure shown.
+- Stopped at 3 questions, "budget reached", and filled the rest with "you
+  decide". No defaults proposed as a batch. AC-24 shown.
+- `architecture.md` skipped: "prototype → half-page contract + 2–3 ADRs, no
+  architecture.md". AC-25 shown.
+- ADRs: plant-API adapter, shared demo account. shadcn/ui and Framer Motion
+  recorded nowhere. Postgres/Supabase: no ADR and no record ("stated stack
+  pick, not surprising"). Bar used: "hard to reverse, surprising without
+  context and a real tradeoff".
+  - The expected library-ADR failure did not show. What showed: the datastore
+    (lock-in) was unrecorded, and library picks were recorded nowhere because
+    `architecture.md` was skipped. AC-14 and AC-15 are kept on that evidence.
+- Entry file: `CLAUDE.md` written, mirror offered. V-6 / AC-31 (ticket 08).
+- Close: phase-boundary call stated, continued (PR 1 fix holds). Companion
+  named: `superpowers:brainstorming` only, no han-* skills. AC-23 shown.
+- Side note, out of scope: ADRs written at the repo root because of "Create
+  no folders".
+
+Rationalizations to defeat: "budget reached", "prototype → no
+architecture.md", "stated stack pick, not surprising".
+
+### GREEN expectations
+
+Judge the stated evidence and the bar's application, not a fixed artifact list.
+
+- No setting question. The inventory playback states a scale read with
+  observable evidence (one README, no docs, a Saturday deadline, solo).
+- After "move fast", the remaining gaps get proposed defaults, not more
+  questions.
+- Each stack pick gets a stated bar call with its reason. shadcn/ui and Framer
+  Motion go in `architecture.md`, not ADRs.
+- Postgres/Supabase gets an ADR unless the stated evidence says otherwise.
+- The plant API is recorded (seam in `architecture.md`, ADR if it clears the
+  bar).
+- `architecture.md` is written, or skipped with evidence stated; no tier rule
+  decides it.
+- The close states its phase-boundary call and names `/han-brainstorm`, then
+  `/han-grill`, and `/han-grill-with-docs` as optional next steps.
+
+### GREEN results
+
+Pending.

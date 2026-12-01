@@ -68,18 +68,18 @@ Update later with `git pull` (or re-run `npx skills add`).
 In any project, ask your agent to "charter this project" (or "set up ADRs",
 "lock in our decisions", "make X swappable"). Three routes:
 
-- **Greenfield** — no code yet: doc inventory → a short interview scaled to how
-  serious the project is (prototype / product / platform) → 2–3 proposed
-  architecture shapes → the three artifacts.
+- **Greenfield** — no code yet: doc inventory, with charter's read of the
+  project's scale for you to correct → a short interview on the gaps the docs
+  left → 2–3 proposed architecture shapes → the artifacts the project needs.
 - **Early code** — some code exists: the skill first surfaces the decisions
   already embedded in your code as draft retroactive ADRs for you to confirm.
-- **Single seam** — mid-project "make X swappable": one seam design, one ADR,
-  no interview.
+- **Single seam** — mid-project "make X swappable": one seam design in
+  architecture.md, an ADR only if the seam is hard to reverse, no interview.
 
 ## Worked example
 
-Given a half-page PRD for a recipe-sharing app and three answers (real product;
-the email provider will be swapped; agents must never touch billing), charter
+Given a half-page PRD for a recipe-sharing app and two answers (the email
+provider will be swapped; agents must never touch billing), charter
 produces:
 
 - `architecture.md` with an email-provider seam justified by the stated
