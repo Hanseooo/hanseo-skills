@@ -54,11 +54,11 @@ no question left to answer, so it never gets written.
 **Deep docs get their own phase.** Intake writes only the brief, the roadmap
 and `AGENTS.md`. Architecture, design and any doc consolidation become entries
 in milestone M0 of the roadmap, and M0 completes like any other milestone
-instead of leaving a setup file behind. At each phase boundary groundwork
-continues in the same session unless context is near its limit, the work moves
-to another tool, directory or person, or you ask for a new session. A hand-off
-names the exact command and a kickoff prompt. This follows Matt's
-phase-boundary tree, where continuing is the option to rule out first. A
+instead of leaving a setup file behind. At each phase boundary groundwork keeps
+going in the same session, and hands off only for a reason it states. This
+follows the phase-boundary tree in
+[Matt Pocock's `ask-matt`](https://github.com/mattpocock/skills), where
+continuing is the option to rule out first. A
 project with no code runs `/project-init` during its first build milestone, once
 the first slice leaves a working check loop, so M0 never waits on code.
 
@@ -161,7 +161,7 @@ it.
 
 charter owns architecture, ADRs and the operating contract, and refuses to
 scaffold. groundwork owns the brief, the project roadmap and `AGENTS.md`'s
-routing, and schedules charter as an M0 session. Need only the decision layer?
+routing, and schedules charter as an M0 entry. Need only the decision layer?
 Run charter alone.
 
 ### How is this different from `setup-matt-pocock-skills`?

@@ -76,6 +76,6 @@ global rules, never a copy of those rules.
 | Scope changes | The brief, after the user agrees |
 ```
 
-Drop rows only for docs the project will not have: a doc an M0 session or the
+Drop rows only for docs the project will not have: a doc an M0 entry or the
 roadmap plans keeps its row. Code at intake → drop the `/project-init` row.
 An existing table keeps its rows, and `/project-init` leaves them as they are.

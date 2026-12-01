@@ -51,6 +51,7 @@
 - **guardrail** — a technical rule every task must obey: one `AGENTS.md` line with a stable `G-` identifier and a `Check:` naming the command or test that fails when it breaks, `none yet` or `advisory`; it cites an ADR when one explains it. project-init's invariants use the same line
 - **repo contract** — the `/project-init` session; first in M0 when code exists, otherwise on the first build milestone, after the first slice leaves a working check loop
 - **M0** — the first milestone, "Project foundations": the deep doc entries groundwork plans and continues into unless a hand-off condition holds, kept as roadmap history once complete; no entry waits on a build milestone
+- **phase boundary** — the end of a phase, such as groundwork's intake or an M0 entry, where the agent continues in the same session unless a hand-off condition holds: context near its limit, the work moving to another tool, directory or person, or the user asking for a new session
 - **current milestone** — the first milestone in the project roadmap not marked Complete; the one `Current:` names and groundwork's resume points to
 - **project-init** — the user-invoked skill that writes or audits `AGENTS.md`'s commands, run steps, testing contract, invariants and scope from repo evidence and a short interview; groundwork's repo contract session
 - **hack-init** — the user-invoked skill that writes a hackathon repo's `AGENTS.md` for a team building one demo in parallel before a deadline

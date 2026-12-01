@@ -1,6 +1,6 @@
 ---
 name: groundwork
-description: Set up a software project's agent docs, or fill the gaps in an existing repo's, and plan the deep sessions for architecture and design.
+description: Set up a software project's agent docs, or fill the gaps in an existing repo's, and plan the deep doc entries for architecture and design.
 disable-model-invocation: true
 ---
 
@@ -69,7 +69,7 @@ confirmation. How to reason, what to ask and which sections fit stay open.
    open; for a real choice, offer options with tradeoffs and recommend where
    evidence favors one. Investigate discoverable facts yourself, dispatching
    research subagents where available. Still no nameable destination → the
-   brief becomes M0's first session, a grilling session, and intake writes only
+   brief becomes M0's first entry, a grilling entry, and intake writes only
    the roadmap and `AGENTS.md`.
 3. **Pick docs.** For each owner row, state whether its trigger is met and the
    evidence. The user confirms. Paths follow the repo's conventions; with none,
@@ -83,7 +83,7 @@ confirmation. How to reason, what to ask and which sections fit stay open.
 Intake is done when every confirmed doc is written or is an M0 entry, every
 command problem the audit found is reported, and every open question has a home.
 
-## M0 sessions
+## M0 entries
 
 M0, "Project foundations", is the first milestone in the project roadmap. Each
 entry is one phase:
@@ -127,7 +127,7 @@ milestone: name it and how to start it, as in Resume step 3.
 Update the existing project roadmap; one roadmap per project. The **current
 milestone** is the first one not Complete.
 
-1. **Reconcile** the roadmap with what is on disk: mark finished M0 sessions
+1. **Reconcile** the roadmap with what is on disk: mark finished M0 entries
    with their links, and name the next one.
 2. **Audit.** Any milestone Complete with no audit under Changes → run the
    audit once for all of them, and record it under Changes with the date and
