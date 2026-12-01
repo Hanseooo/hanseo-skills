@@ -109,7 +109,16 @@ Skill at `7ac114c`, one sample per model.
   section for React + Vite, shadcn/ui, Framer Motion and Vercel, each with a
   reason; the plant API is an adapter row. Postgres/Supabase got ADR-001, and
   the contract kept Locked decisions and the Conflict clause because an ADR
-  exists. `AGENTS.md` only, no `CLAUDE.md`, no mirror. Close as before. Pass. Seen and left: ADRs land
+  exists. `AGENTS.md` only, no `CLAUDE.md`, no mirror. Close as before. Pass.
+- **Opus rerun (`3d3393c`).** Two questions (scale playback, shape approval);
+  defaults proposed instead of an interview. `architecture.md` (61 lines) put
+  all five picks under "Stack picks (below the ADR bar)" with reasons; Postgres
+  "a day to move" at one table, "revisit with an ADR if Supabase Auth/RLS/
+  Realtime get adopted". No ADRs, and the contract in `AGENTS.md` (16 lines)
+  dropped Locked decisions and the Conflict clause, so the no-ADR branch of the
+  template held. No `CLAUDE.md`, no mirror. Close named the han-* skills and
+  continued. Pass. Seen and left: guardrails from accepted defaults tagged
+  "(user rule)"; the shape proposal still costs one question in move-fast mode. Seen and left: ADRs land
   at the repo root because SKILL.md says "Create no folders" (RED did the same).
 
 ## V-6: entry file is AGENTS.md — 2026-12-01
