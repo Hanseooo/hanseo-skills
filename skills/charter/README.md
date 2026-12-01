@@ -32,7 +32,9 @@ fixes:
 1. `architecture.md` — system shape, module boundaries, seams, folder map
 2. ADRs — locked decisions, each with a named escape hatch
 3. A per-project operating contract referencing both, with each guardrail naming
-   its check. It goes in an existing `AGENTS.md`, and otherwise in `CLAUDE.md`
+   its check. It goes in `AGENTS.md`, a new one when the repo has neither entry
+   file. A repo whose `CLAUDE.md` holds more than an import of `AGENTS.md` keeps
+   it in `CLAUDE.md`
 
 No code, no runtime, no vendor lock-in — just `SKILL.md` plus reference
 markdown files that any agent capable of reading files and following
@@ -86,7 +88,7 @@ produces:
   volatility — and a "deliberately not abstracted" list for everything else
 - ADRs for the stack and the seam, each ending in an escape hatch: *to change
   this, write a new ADR and flag a human — do not implement first*
-- a one-page `CLAUDE.md` (mirrorable as `AGENTS.md`) whose billing guardrail
+- a one-page `AGENTS.md` whose billing guardrail
   traces to its ADR
 
 ## What it deliberately is not

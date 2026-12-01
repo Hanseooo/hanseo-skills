@@ -45,13 +45,17 @@ the first module is built.
 5. **Write the artifacts the project needs**, stating the evidence for each, from
    `references/templates/`. No scale rules one out: a small project with an
    external service may get a short architecture.md. Merge, never overwrite:
-   existing CLAUDE.md gets only a delimited charter section; existing ADRs keep
-   their own format and numbering; existing architecture.md is amended.
-   An AGENTS.md with no CLAUDE.md, or with a CLAUDE.md that only imports it → the
-   charter section goes in AGENTS.md, between its `charter:begin` and `charter:end`
-   markers, and the file list ends there: a CLAUDE.md beside it stops AGENTS.md
-   loading in Claude Code. The section holds the contract only; purpose lines and
-   commands sit outside it.
+   existing ADRs keep their own format and numbering; existing architecture.md
+   is amended.
+   The contract is a section between `charter:begin` and `charter:end` markers,
+   holding the contract only; purpose lines and commands sit outside it, and
+   everything else in its file stays untouched. Its wording stays tool-agnostic.
+   Claude Code reads AGENTS.md on its own when no `CLAUDE.md`, `.claude/CLAUDE.md`
+   or `CLAUDE.local.md` sits in the working directory or above. So no CLAUDE.md,
+   or one that only imports AGENTS.md → the section goes in AGENTS.md, a new one
+   if none exists, and no CLAUDE.md is written. Any other CLAUDE.md → the section
+   goes there. If it lacks `@AGENTS.md` and an AGENTS.md exists, AGENTS.md does
+   not load: say so at the close and propose that import line; the user decides.
    An ADR records a decision that is hard to reverse, surprising without context
    and a real tradeoff. Hard to reverse means a technology choice that carries
    lock-in: database, message bus, auth provider, deployment target. Not every
@@ -60,7 +64,6 @@ the first module is built.
    with no tradeoff to record is a guardrail with no ADR. A value such as a price
    or a page size goes in the doc or spec that owns it.
    Monorepo: charter the root by default; if clearly multi-package, ask which.
-   No AGENTS.md → offer a mirror; keep contract wording tool-agnostic either way.
 6. **Self-review gate.** The contract sits between its markers; every guardrail
    traces to an ADR or a rule the user stated and has a `G-` ID and a `Check:`
    field; every ADR clears step 5's three-part bar, including its meaning of
