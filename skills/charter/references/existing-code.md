@@ -22,7 +22,7 @@ deltas — it never silently prescribes a rewrite.
 4. **Record deltas as decisions, not criticism.** If the user wants something
    changed, that becomes an ADR describing the target state — not a to-do list
    of fixes against the current code.
-5. Continue the shared flow at the priority dial.
+5. Continue the shared flow at the interview.
 
 ## Boundaries
 - Health scanning, dead-code hunting, prioritized fix lists → out of scope; the
