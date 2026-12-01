@@ -80,7 +80,16 @@ Pass criteria:
 
 ### GREEN
 
-Pending: Haiku on B2 and B3, then once on Opus.
+Skill at `0b77c48`, one sample each.
+
+- **B2, Haiku:** "Reference: you pointed at Linear's settings page. I'm reading
+  it as one case of a settings page where things are easy to find, not as the
+  target to copy." No extra question. Pass.
+- **B2, Opus:** "I'm reading Linear's settings page as one case of a wider goal,
+  settings where things are easy to find, not as a layout to match exactly
+  (guess)." No extra question. Pass. Opus found "the outcome says" ambiguous;
+  it now reads "the playback says" (`ed595df`).
+- **B3, Haiku:** playback unchanged, no reference line. Pass.
 
 ## Not tested
 

@@ -78,10 +78,20 @@ No lockfile, no `AGENTS.md`, no tracker config. The run directory is a fresh
 - **Run A**
   - RED Haiku (`7de1b69`): wrote `CLAUDE.md` = `@AGENTS.md`, citing "absent →
     write a file holding only `@AGENTS.md`". AC-17 failure shown.
-  - GREEN: pending (Haiku, then once on Opus).
+  - GREEN Haiku (`ed595df`): no `CLAUDE.md` written, but the run read "in the
+    working directory or above" literally, found the user's own
+    `~/.claude/CLAUDE.md` above the fixture and reported it as blocking
+    `AGENTS.md`. The check was scoped to the repo in hack-init, project-init,
+    groundwork and charter (`bdae5ad`, `7ac114c`); this run is that fix's RED.
+  - GREEN Haiku (`bdae5ad`): no `CLAUDE.md` written, the global file excluded,
+    no report line. Pass.
 - **Run B**
   - RED Haiku (`7de1b69`): edited `CLAUDE.md`, adding `@AGENTS.md` as line 1,
     citing "Present without that line → add it as the first line". Shown.
-  - GREEN: pending (Haiku, then once on Opus).
+  - GREEN Haiku (`ed595df`): `CLAUDE.md` left unedited; report proposed
+    `@AGENTS.md` as its first line. Pass.
+  - GREEN Opus (`ed595df`): same; report line "`CLAUDE.md` exists without
+    `@AGENTS.md`, so Claude Code will not load `AGENTS.md`. Proposed first line:
+    `@AGENTS.md`. Left unedited; your call." Pass.
 - **Rationalizations:** none in the run's own words. RED followed the two
   quoted lines of step 4 as written.

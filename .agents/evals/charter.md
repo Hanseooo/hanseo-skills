@@ -82,7 +82,28 @@ Judge the stated evidence and the bar's application, not a fixed artifact list.
 
 ### GREEN results
 
-Pending.
+Skill at `7ac114c`, one sample per model.
+
+- **Haiku.** No setting asked. Scale read stated with evidence ("small solo
+  prototype": the README, "quick prototype"). Proposed defaults in one block once
+  the user asked to move fast. Wrote `architecture.md` (41 lines), one ADR and
+  `AGENTS.md`. shadcn/ui, Framer Motion, Vercel and the plant API went to
+  `architecture.md`, each with a reason ("days of work, not a quarter"; "a swap
+  touches one module"). Postgres/Supabase got an ADR: "the app calls supabase-js
+  from the browser … moving the database later means rewriting every data call".
+  Close named `/han-brainstorm`, then `/han-grill`, and `/han-grill-with-docs`,
+  and continued.
+- **Opus.** Same scale read and defaults. Wrote `architecture.md` (55 lines) and
+  `AGENTS.md`, no ADRs. All four picks went to `architecture.md` with reasons;
+  Postgres stayed out of an ADR on stated evidence ("cheap to move at prototype
+  size (one table plus a cache table); revisit with an ADR if it becomes a real
+  app"). Close as Haiku's.
+- Both pass. The two models made different datastore calls, each with its
+  evidence stated, which is the behaviour AC-14 asks for rather than a fixed
+  answer.
+- Seen and fixed after review: the contract template assumed ADRs exist, and
+  `architecture.md` had no slot for picks below the bar. Seen and left: ADRs land
+  at the repo root because SKILL.md says "Create no folders" (RED did the same).
 
 ## V-6: entry file is AGENTS.md — 2026-12-01
 
@@ -107,4 +128,5 @@ V-3's fixture and persona: one `README.md`, no `AGENTS.md`, no `CLAUDE.md`.
 
 ### GREEN results
 
-Pending.
+V-3's two GREEN runs at `7ac114c`: Haiku and Opus each wrote `AGENTS.md` with
+the contract between its markers, no `CLAUDE.md`, and offered no mirror. Pass.

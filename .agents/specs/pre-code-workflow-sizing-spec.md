@@ -320,7 +320,7 @@ Results are recorded in `.agents/evals/<skill>.md` with the baseline's rationali
 - CONTEXT.md (AC-20) is wording only, so it gets no eval.
 - Before the RED runs, the fixture persona sheets move from the session scratchpad into
   `.agents/evals/groundwork.md`, sanitized.
-- PR 1's results (V-1, V-2) are in `.agents/evals/groundwork.md`; PR 2's (V-3 to V-6) have not run.
+- PR 1's results (V-1, V-2) are in `.agents/evals/groundwork.md`; PR 2's (V-3 to V-6) are in `.agents/evals/charter.md`, `hack-init.md` and `han-brainstorm.md`.
 
 ## Open decisions
 
