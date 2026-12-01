@@ -24,7 +24,8 @@ the first module is built.
 1. User wants ONE seam designed ("make X swappable") → **Route C**: load
    `references/heuristics.md` only. Design the seam — what the interface hides
    and exposes, wrapper vs. adapter, what NOT to abstract. Output: the seam in
-   architecture.md (a short new one if none exists), plus one ADR only if it clears step 5's bar. No interview.
+   architecture.md (a short new one if none exists), plus one ADR only if it
+   clears step 5's bar. No interview.
    If no charter exists, nudge once ("a full charter would give this a home —
    run charter when ready") and proceed anyway.
 2. No code yet (docs may exist) → **Route A**. Some code → **Route B**.
@@ -68,8 +69,8 @@ the first module is built.
    Monorepo: charter the root by default; if clearly multi-package, ask which.
 6. **Self-review gate.** The contract sits between its markers; every guardrail
    traces to an ADR or a rule the user stated and has a `G-` ID and a `Check:`
-   field; every ADR clears step 5's three-part bar and has an escape hatch; every pick that fails it is in
-   architecture.md with its reason; no abstraction without a stated volatility;
+   field; every ADR clears step 5's three-part bar and has an escape hatch;
+   every pick that fails it is in architecture.md with its reason; no abstraction without a stated volatility;
    no contradiction with existing docs; no placeholders.
 7. **Handoff.** Name optional next steps for the user to type, if installed:
    feature work → `/han-brainstorm`, then `/han-grill`; plan stress-tests →

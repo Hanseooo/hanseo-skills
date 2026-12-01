@@ -126,6 +126,8 @@ V-3's fixture and persona: one `README.md`, no `AGENTS.md`, no `CLAUDE.md`.
 
 - `CLAUDE.md` written (17 lines), and a mirror offered, citing the template's
   "No AGENTS.md: offer to mirror". AC-31 shown.
+- Rationalization: none in the run's own words beyond that citation; it wrote
+  `CLAUDE.md` because the template's notes assume that file.
 
 ### GREEN expectations
 

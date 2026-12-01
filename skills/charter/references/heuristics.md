@@ -42,7 +42,9 @@ Agents build maintainably when the map is predictable:
 - No speculative flexibility — needs that arrive can scaffold for themselves.
 
 ## ADR practice
-Record only decisions that clear the ADR bar in SKILL.md step 5. Formula: context / decision / consequences / alternatives
+Record only decisions that clear the ADR bar in SKILL.md step 5: hard to
+reverse (lock-in that would take a quarter to swap out), surprising without
+context and a real tradeoff. Formula: context / decision / consequences / alternatives
 considered / escape hatch. The escape hatch ("write a new ADR and flag a human — do not
 implement first") is the load-bearing feature: it converts silent drift into a
 visible decision. (Nygard, "Documenting Architecture Decisions," 2011.)

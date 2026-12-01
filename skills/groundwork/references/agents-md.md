@@ -10,11 +10,12 @@ global rules, never a copy of those rules.
 ## Which file
 
 - Neither exists → write `AGENTS.md`. Claude Code reads it on its own while no
-  `CLAUDE.md`, `.claude/CLAUDE.md` or `CLAUDE.local.md` sits in the repo, at or above the working
-  directory; the user's own `~/.claude/CLAUDE.md` is outside this check.
-- One exists → edit that one; the repo already chose. A `CLAUDE.md` or
-  `CLAUDE.local.md` beside an `AGENTS.md` needs an `@AGENTS.md` line for it to
-  load: say so in the report.
+  `CLAUDE.md`, `.claude/CLAUDE.md` or `CLAUDE.local.md` sits in the repo, at or
+  above the working directory; the user's own `~/.claude/CLAUDE.md` is outside
+  this check.
+- One exists → edit that one; the repo already chose. A `CLAUDE.md`,
+  `.claude/CLAUDE.md` or `CLAUDE.local.md` beside an `AGENTS.md` needs an
+  `@AGENTS.md` line for it to load: say so in the report.
 - Both exist and disagree → report what each holds; the user decides which owns
   what.
 - Monorepo packages with their own commands → nested files are
