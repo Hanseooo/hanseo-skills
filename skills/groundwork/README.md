@@ -4,7 +4,8 @@
 
 Set up the docs an agent needs to build a software project well, or fill the
 gaps in an existing repo's. It writes a project brief, a project roadmap and
-`AGENTS.md`, and plans architecture and design as their own focused sessions.
+`AGENTS.md`, and plans architecture and design as M0 entries that it works
+through in the same session unless one needs a hand-off.
 
 ## Where this sits
 
@@ -49,13 +50,16 @@ answers it: where the project is going, in what order, how to run it, how it is
 built, how the UI behaves. Every other doc links to the owner. A master spec has
 no question left to answer, so it never gets written.
 
-**Deep docs get their own sessions.** Intake writes only the brief, the roadmap
+**Deep docs get their own phase.** Intake writes only the brief, the roadmap
 and `AGENTS.md`. Architecture, design and any doc consolidation become entries
-in milestone M0 of the roadmap. Each one runs in a fresh session with a
-kickoff prompt, so each topic gets full attention, and M0 completes like any
-other milestone instead of leaving a setup file behind. A project with no code
-runs `/project-init` during its first build milestone, once the first slice
-leaves a working check loop, so M0 never waits on code.
+in milestone M0 of the roadmap, and M0 completes like any other milestone
+instead of leaving a setup file behind. At each phase boundary groundwork
+continues in the same session unless context is near its limit, the work moves
+to another tool, directory or person, or you ask for a new session. A hand-off
+names the exact command and a kickoff prompt. This follows Matt's
+phase-boundary tree, where continuing is the option to rule out first. A
+project with no code runs `/project-init` during its first build milestone, once
+the first slice leaves a working check loop, so M0 never waits on code.
 
 **Docs stay tied to the code.** Commands come from `/project-init`, which records
 only what the scripts and CI show or you tell it. Versions and file lists stay in config. A doc that contradicts
@@ -139,13 +143,14 @@ session stops at its agenda.
 Intake reads the repo, settles the destination with you, and says which docs
 the project needs and why. In an existing repo it first audits each doc as
 present, stale, competing, unrouted or missing. You see every draft in one
-message before anything is written. It ends by naming M0's first session and
-the commands to start it. Run `/groundwork` again later and it resumes M0
-instead of starting over, or re-runs the audit once M0 is complete.
+message before anything is written. It then continues into M0's first entry,
+or names the command to start it when it hands off. Run `/groundwork` again
+later and it resumes M0 instead of starting over, or re-runs the audit once M0
+is complete.
 
-On a new project the usual order is `/groundwork`, `/charter` in a fresh session,
-the first build slice, then `/project-init`. groundwork schedules charter and you
-can decline it.
+On a new project the usual order is `/groundwork`, `/charter`, the first build
+slice, then `/project-init`. groundwork schedules charter and you can decline
+it.
 
 ## FAQ
 

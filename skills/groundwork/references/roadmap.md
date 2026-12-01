@@ -51,8 +51,8 @@ Evidence: <link once complete>
 
 ## M0 kickoff prompts
 
-Each M0 session starts in a fresh session, so its kickoff carries what that
-session needs:
+An M0 entry handed off at a phase boundary (`SKILL.md`) starts without this
+session's context, so its kickoff carries what that session needs:
 
 - what to read first (the brief, this roadmap, relevant existing docs)
 - what to settle, as topics, never pre-made answers

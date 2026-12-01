@@ -9,8 +9,9 @@ disable-model-invocation: true
 Lay the groundwork an agent needs to build a software project well, whatever
 its stack or kind: a **project brief** that says where the project is going, a
 **project roadmap** that says how far it has got, and an `AGENTS.md` that says
-where each doc lives and when to update it. Deeper docs are planned as **M0** sessions, each run
-in a fresh session, rather than written shallow now.
+where each doc lives and when to update it. Deeper docs are planned as **M0**
+entries rather than written shallow now, and groundwork continues into them at
+each **phase boundary** (below).
 
 ## Paths
 
@@ -81,8 +82,7 @@ confirmation. How to reason, what to ask and which sections fit stay open.
    [brief](references/brief.md), [roadmap](references/roadmap.md),
    [AGENTS.md](references/agents-md.md). Show every draft or diff in one
    message and take one confirmation, however hurried the user is.
-5. **Write**, then hand off: name M0's first session and the exact commands to
-   start it, and stop.
+5. **Write**, then make the phase-boundary call for M0's first entry.
 
 Intake is done when every confirmed doc is written or is an M0 entry, every
 command problem the audit found is reported, and every open question has a home.
@@ -90,7 +90,7 @@ command problem the audit found is reported, and every open question has a home.
 ## M0 sessions
 
 M0, "Project foundations", is the first milestone in the project roadmap. Each
-entry is one fresh session with a kickoff prompt (shape in
+entry is one phase with a kickoff prompt (shape in
 [references/roadmap.md](references/roadmap.md)):
 
 - **Architecture** → `/charter`. The kickoff names the entry file that holds its
@@ -105,6 +105,21 @@ entry is one fresh session with a kickoff prompt (shape in
   build milestone instead: the first slice leaves a working check loop, and
   `/project-init` runs before the second slice.
 
-Name each session's companion skill by command. User-invoked skills fire only
-when the user types them. A companion that is not installed → the entry reads
-"needs <skill>", and groundwork leaves that doc to it.
+Name each entry's companion skill by command. User-invoked skills fire only
+when the user types them, so continuing into one means asking the user to type
+it here. A companion that is not installed → the entry reads "needs <skill>",
+and groundwork leaves that doc to it.
+
+## Phase boundary
+
+At the end of intake and of each M0 entry, state your call. Continue into the
+next entry in this session unless a hand-off condition holds:
+
+- context is near its limit
+- the work moves to another tool, directory or person
+- the user asks for a new session
+
+Continuing keeps this session's reasoning as a primary source; a hand-off
+passes on a summary. A hand-off names the next entry's exact command, in the
+form its tool uses, and gives its kickoff. Either way, a finished entry is
+marked done with its link.
