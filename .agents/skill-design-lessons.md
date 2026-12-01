@@ -36,7 +36,8 @@ was more rigid than the skills it meant to improve.
 6. **Continue by default at a phase boundary.** Hand off only when context is
    near its limit, or the work moves to another tool, directory or person. A
    fixed "each in a fresh session" rule cost five sessions on a nine-file
-   repo. Source: Matt's `ask-matt/PHASE-BOUNDARIES.md`.
+   repo. Source: `ask-matt/PHASE-BOUNDARIES.md` in
+   [Matt Pocock's skills](https://github.com/mattpocock/skills).
 7. **State the reading instead of adding a question.** One sentence in a
    playback ("reading X as one case of Y") catches a misread at no cost. A
    mandatory question fires on every input, including the ones read correctly.

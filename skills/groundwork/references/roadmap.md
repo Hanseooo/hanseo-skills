@@ -13,8 +13,8 @@ Current: M<n> — <link to its docket, or its single spec>
 
 ## M0 — Project foundations
 Status: In progress
-Sessions:
-- [ ] <Session name> — <commands to type>
+Entries:
+- [ ] <Entry name> — <commands to type>
   Needs: <docs or decisions it reads>. Writes: <doc>. Done: <link once written>
 
 ## M1 — <usable outcome>

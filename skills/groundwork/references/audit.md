@@ -23,7 +23,7 @@ scope is Competing, whatever it says.
 - **Commands.** Compare documented commands with the manifest scripts, task
   runner and CI. A documented command with no source is Stale. A script with a
   test, lint, typecheck or e2e role and no documentation is Missing, usually
-  the most valuable gap. Either one puts the `/project-init` session first in the
+  the most valuable gap. Either one puts the `/project-init` entry first in the
   current milestone.
 - **Status.** Todo files, handoff logs, "current state" sections and slice
   detail on the roadmap's `Current:` line all hold status. The project roadmap
