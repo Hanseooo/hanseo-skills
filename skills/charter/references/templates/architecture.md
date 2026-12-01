@@ -25,6 +25,9 @@ A layer exists because something behind it is expected to change.
 |---|---|---|---|
 | <name> | <vendor SDKs, auth, retries…> | <domain-shaped operations> | <what will change, per whom> |
 
+## Stack picks (below the ADR bar)
+- <pick> — <reason>
+
 ## Deliberately NOT abstracted
 - <point> — <why no change is expected here>
 

@@ -85,11 +85,12 @@ provider will be swapped; agents must never touch billing), charter
 produces:
 
 - `architecture.md` with an email-provider seam justified by the stated
-  volatility — and a "deliberately not abstracted" list for everything else
-- ADRs for the stack and the seam, each ending in an escape hatch: *to change
-  this, write a new ADR and flag a human — do not implement first*
-- a one-page `AGENTS.md` whose billing guardrail
-  traces to its ADR
+  volatility, each stack pick below the ADR bar with its reason, and a
+  "deliberately not abstracted" list for everything else
+- an ADR for each pick that clears the bar (hard to reverse, surprising without
+  context, a real tradeoff), each ending in an escape hatch: *to change this,
+  write a new ADR and flag a human — do not implement first*
+- a one-page `AGENTS.md` whose billing guardrail traces to the user's stated rule
 
 ## What it deliberately is not
 

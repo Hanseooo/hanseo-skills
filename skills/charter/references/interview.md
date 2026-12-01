@@ -5,8 +5,7 @@ never re-ask what a doc answers; confirm the inference instead ("Your PRD implie
 X — locking that in, correct?"). Batch closely related questions via multi-select
 where safe.
 
-No fixed question count: the gaps decide the length. When the user wants to
-move fast, propose defaults for the remaining gaps instead of asking.
+No fixed question count: the gaps decide the length.
 
 ## Change scenarios (core bank — pick per gap)
 Volatility determines where abstraction belongs, so target it directly:

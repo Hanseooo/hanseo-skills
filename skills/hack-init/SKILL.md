@@ -48,7 +48,7 @@ encodes that trade.
    Show every draft in one message, take one confirmation, then write.
 
 5. **Report**: files written, slots still open, the tracker step if step 3
-   flagged it, a `CLAUDE.md` that blocks `AGENTS.md` from step 4, then stop.
+   flagged it, the `CLAUDE.md` import line step 4 proposes, if any, then stop.
    The kickoff sequence lives in the written `AGENTS.md`.
 
 ## Template

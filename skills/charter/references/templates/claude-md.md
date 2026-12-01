@@ -1,11 +1,8 @@
 <!--
 Template notes (do not copy into output):
-- As long as the project needs. Reference architecture.md only if it exists.
-- The file is chosen by SKILL.md step 5: AGENTS.md (a new one if the repo has neither
-  entry file, and no CLAUDE.md is written), or an existing CLAUDE.md that does more than
-  import AGENTS.md. Either way, add/update ONLY the section between the markers below;
-  leave everything else untouched.
-- Wording must stay tool-agnostic (say "agent", not the name of any product).
+- As long as the project needs. Reference architecture.md and the ADRs only if they
+  exist. With no ADRs, drop "Locked decisions" and the "Conflict clause".
+- Which file, and what stays untouched in it: SKILL.md step 5.
 - Guardrail IDs are stable. Number from the highest G- ID already in the file. A G- rule
   already in the file stays where it is; cite its ID rather than restating it.
 - Trace: (ADR-NNN), or (user rule) for a rule the user stated with no tradeoff to record.
