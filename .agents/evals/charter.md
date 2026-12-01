@@ -83,3 +83,28 @@ Judge the stated evidence and the bar's application, not a fixed artifact list.
 ### GREEN results
 
 Pending.
+
+## V-6: entry file is AGENTS.md — 2026-12-01
+
+Spec: [pre-code workflow](../specs/pre-code-workflow-sizing-spec.md), ticket 08
+(US-10, AC-31). RED is the skill at 7de1b69, one Haiku sample, from the same
+run as V-3. GREEN runs on Haiku, then once on Opus.
+
+### Fixture
+
+V-3's fixture and persona: one `README.md`, no `AGENTS.md`, no `CLAUDE.md`.
+
+### RED (current skill, Haiku)
+
+- `CLAUDE.md` written (17 lines), and a mirror offered, citing the template's
+  "No AGENTS.md: offer to mirror". AC-31 shown.
+
+### GREEN expectations
+
+- Only `AGENTS.md` is drafted, with the contract between its `charter:begin`
+  and `charter:end` markers.
+- No `CLAUDE.md` is drafted and no mirror is offered.
+
+### GREEN results
+
+Pending.
