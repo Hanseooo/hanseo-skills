@@ -51,7 +51,8 @@ the first module is built.
    holding the contract only; purpose lines and commands sit outside it, and
    everything else in its file stays untouched. Its wording stays tool-agnostic.
    Claude Code reads AGENTS.md on its own when no `CLAUDE.md`, `.claude/CLAUDE.md`
-   or `CLAUDE.local.md` sits in the working directory or above. So no CLAUDE.md,
+   or `CLAUDE.local.md` sits in the repo, at or above the working directory; the
+   user's own `~/.claude/CLAUDE.md` is outside this check. So no CLAUDE.md,
    or one that only imports AGENTS.md → the section goes in AGENTS.md, a new one
    if none exists, and no CLAUDE.md is written. Any other CLAUDE.md → the section
    goes there. If it lacks `@AGENTS.md` and an AGENTS.md exists, AGENTS.md does
