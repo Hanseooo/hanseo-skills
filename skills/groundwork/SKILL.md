@@ -119,7 +119,8 @@ next entry in this session unless a hand-off condition holds:
 Continuing keeps this session's reasoning as a primary source; a hand-off
 passes on a summary. A hand-off names the next entry's exact command, in the
 form its tool uses, and gives its kickoff. Either way, a finished entry is
-marked done with its link.
+marked done with its link. After M0's last entry, the next step is the current
+milestone: name it and how to start it, as in Resume step 3.
 
 ## Resume
 

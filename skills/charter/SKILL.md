@@ -59,9 +59,13 @@ the first module is built.
    with existing docs; no placeholders.
 7. **Handoff.** Name optional companions only if installed: feature design →
    brainstorming; plan stress-tests → grill-with-docs; later health checks →
-   audit skills. The charter stands alone without them. Close by pointing the
-   user at a fresh session that reads these artifacts before building — the
-   decision layer is the cheap context reload, not this conversation's history.
+   audit skills. The charter stands alone without them. Close by stating your
+   phase-boundary call: continue in this session unless context is near its
+   limit, the work moves to another tool, directory or person, or the user asks
+   for a new session. A hand-off gives a kickoff that names the next step's
+   command, if it has one, and points the next session at these artifacts before
+   building: the decision layer is the cheap context reload, not this
+   conversation's history.
 
 ## Rules
 - Defaults recommend, users decide. One pushback = record the choice and move on.
