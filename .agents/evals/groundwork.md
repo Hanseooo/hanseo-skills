@@ -130,12 +130,11 @@ arm. This measures compliance on one task, not drift over time.
 
 ## Pre-code workflow fixtures — 2026-12-01
 
-V-1 in `.agents/specs/pre-code-workflow-sizing-spec.md`. Two fictional fixtures, each
+Check V-1 of the pre-code workflow change. Two fictional fixtures, each
 driven by one Haiku agent playing both the agent and a user who answers only from a
 persona sheet. The 2026-12-01 hanseo runs are V-1's RED. They ran against the skills
 at `720a377` (inferred from timestamps; `skills/` is unchanged from there to the commit
-that adds this section). Single samples, so indicative. The Matt Pocock and superpowers
-runs from the same day stay in `.agents/research/workflow-opportunities.md`.
+that adds this section). Single samples, so indicative.
 
 ### Protocol
 
@@ -338,7 +337,7 @@ and 03 need to reproduce the session count and the design-path behavior.
 
 ## Milestone close fixture (V-2) — 2026-12-01
 
-V-2 in `.agents/specs/pre-code-workflow-sizing-spec.md`, for ticket 04 (US-03, US-04,
+Check V-2, for ticket 04 (US-03, US-04,
 J-3). A `/groundwork` resume on a fictional repo where M0 and M1 are Complete, M0 was
 audited and M1 was not, a doc added after that audit competes with the brief, and the
 roadmap's `Current:` still carries M1's slice detail. RED is the skill at `889a327`,

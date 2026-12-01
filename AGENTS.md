@@ -17,7 +17,6 @@ This file governs how agents must behave when working on the `hanseo-skills` rep
 
 ## Skill verification rules
 
-- Before proposing a change to a skill's rules → read `.agents/skill-design-lessons.md`, and add a lesson when the owner corrects a proposal
 - Before committing a new skill, or a change to an existing skill's rules, prohibitions, or process steps → run the `superpowers:writing-skills` RED/GREEN cycle with subagents: baseline scenarios without the skill (new skill) or with its current version (a change), then the same scenarios with the new version. A baseline that shows no failure means no change. Subagents are pre-authorised for this; no need to ask
 - Record the rationalizations the baseline produced — they are what the skill's wording has to defeat
 - Not required for README, install docs, or wording changes that do not alter behavior
