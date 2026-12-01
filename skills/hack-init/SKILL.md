@@ -39,8 +39,9 @@ encodes that trade.
      ticket 01 adds it". An existing `AGENTS.md` is amended in
      place; sections the template lacks stay word for word.
    - `CLAUDE.md`: Claude Code reads `AGENTS.md` on its own when no
-     `CLAUDE.md`, `.claude/CLAUDE.md` or `CLAUDE.local.md` sits in the working
-     directory or above. None of those → write no `CLAUDE.md`. One exists and
+     `CLAUDE.md`, `.claude/CLAUDE.md` or `CLAUDE.local.md` sits in the repo, at
+     or above the working directory; the user's own `~/.claude/CLAUDE.md` is
+     outside this check. None of those → write no `CLAUDE.md`. One exists and
      lacks `@AGENTS.md` → `AGENTS.md` does not load. Leave the file unedited
      and propose that import as its first line in the report; the user decides.
 

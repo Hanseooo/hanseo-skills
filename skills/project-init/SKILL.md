@@ -183,7 +183,8 @@ reading agent's global configuration supplies general rules.
 ## Phase 4: Companion files
 
 Claude Code reads `AGENTS.md` on its own (v2.1.277 and later) when no `CLAUDE.md`,
-`.claude/CLAUDE.md` or `CLAUDE.local.md` sits in the working directory or above.
+`.claude/CLAUDE.md` or `CLAUDE.local.md` sits in the repo, at or above the working
+directory; the user's own `~/.claude/CLAUDE.md` is outside this check.
 
 - None of those → write no `CLAUDE.md`.
 - One exists and lacks `@AGENTS.md` → `AGENTS.md` does not load. Say so in the
