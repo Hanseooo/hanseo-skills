@@ -72,7 +72,8 @@ agents tend to follow a stale file over the code.
 **Rules point at checks.** Docs are advice an agent can ignore. A technical rule
 is one `G-` line in `AGENTS.md` naming the command that fails when it breaks, or
 saying `none yet` or `advisory`. Product promises stay in the brief. Only a decision
-that is hard to reverse, surprising and a real tradeoff becomes an ADR.
+that is hard to reverse (lock-in that would take a quarter to swap out, as
+`/charter` defines it), surprising and a real tradeoff becomes an ADR.
 
 **The roadmap feeds docket.** Each milestone holds an outcome, exit criteria,
 dependencies, project rules and exclusions, which is exactly the destination

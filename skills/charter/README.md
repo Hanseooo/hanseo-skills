@@ -18,10 +18,11 @@ because nothing told it not to. Session 9 proposes migrating vendors, unaware
 someone already decided this stays put. Three sessions, three contradictory
 architectures, no record of why any of it happened.
 
-**After charter:** one ADR says the vendor is wrapped, why, and what to do if
-that stops being true — *write a new ADR and flag a human, don't implement the
-change first.* Every agent reads it before touching that seam. Disagreement
-becomes a new ADR, not silent drift.
+**After charter:** `architecture.md` says the vendor is wrapped and why, and a
+guardrail says what to do if that stops being true: *record the new decision and
+flag a human, don't implement the change first.* Every agent reads it before
+touching that seam. A choice that is hard to reverse gets an ADR as well.
+Disagreement becomes a recorded decision, not silent drift.
 
 ## What it produces
 
@@ -32,7 +33,10 @@ fixes:
 1. `architecture.md` — system shape, module boundaries, seams, folder map
 2. ADRs — locked decisions, each with a named escape hatch
 3. A per-project operating contract referencing both, with each guardrail naming
-   its check. It goes in an existing `AGENTS.md`, and otherwise in `CLAUDE.md`
+   its check. It goes in `AGENTS.md`, a new one when the repo has neither entry
+   file. A repo whose `CLAUDE.md` (or `.claude/CLAUDE.md`, `CLAUDE.local.md`)
+   holds more than an import of `AGENTS.md` keeps it there, and when an
+   `AGENTS.md` exists without that import, charter proposes the import line
 
 No code, no runtime, no vendor lock-in — just `SKILL.md` plus reference
 markdown files that any agent capable of reading files and following
@@ -68,26 +72,27 @@ Update later with `git pull` (or re-run `npx skills add`).
 In any project, ask your agent to "charter this project" (or "set up ADRs",
 "lock in our decisions", "make X swappable"). Three routes:
 
-- **Greenfield** — no code yet: doc inventory → a short interview scaled to how
-  serious the project is (prototype / product / platform) → 2–3 proposed
-  architecture shapes → the three artifacts.
+- **Greenfield** — no code yet: doc inventory, with charter's read of the
+  project's scale for you to correct → a short interview on the gaps the docs
+  left → 2–3 proposed architecture shapes → the artifacts the project needs.
 - **Early code** — some code exists: the skill first surfaces the decisions
   already embedded in your code as draft retroactive ADRs for you to confirm.
-- **Single seam** — mid-project "make X swappable": one seam design, one ADR,
-  no interview.
+- **Single seam** — mid-project "make X swappable": one seam design in
+  architecture.md, an ADR only if the seam is hard to reverse, no interview.
 
 ## Worked example
 
-Given a half-page PRD for a recipe-sharing app and three answers (real product;
-the email provider will be swapped; agents must never touch billing), charter
+Given a half-page PRD for a recipe-sharing app and two answers (the email
+provider will be swapped; agents must never touch billing), charter
 produces:
 
 - `architecture.md` with an email-provider seam justified by the stated
-  volatility — and a "deliberately not abstracted" list for everything else
-- ADRs for the stack and the seam, each ending in an escape hatch: *to change
-  this, write a new ADR and flag a human — do not implement first*
-- a one-page `CLAUDE.md` (mirrorable as `AGENTS.md`) whose billing guardrail
-  traces to its ADR
+  volatility, each stack pick below the ADR bar with its reason, and a
+  "deliberately not abstracted" list for everything else
+- an ADR for each pick that clears the bar (hard to reverse, surprising without
+  context, a real tradeoff), each ending in an escape hatch: *to change this,
+  write a new ADR and flag a human — do not implement first*
+- a one-page `AGENTS.md` whose billing guardrail traces to the user's stated rule
 
 ## What it deliberately is not
 

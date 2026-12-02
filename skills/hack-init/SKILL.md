@@ -14,8 +14,8 @@ encodes that trade.
 ## Steps
 
 1. **Read the repo.** Root listing, manifest scripts and lockfile, Playwright
-   or other test config, `AGENTS.md`, `CLAUDE.md`, `docs/agents/issue-tracker.md`,
-   `git remote -v`. Done when every `<slot>` in the template has a value from
+   or other test config, `AGENTS.md`, any `CLAUDE.md` step 4 names,
+   `docs/agents/issue-tracker.md`, `git remote -v`. Done when every `<slot>` in the template has a value from
    evidence, an answer to collect in step 2, or a placeholder this file names.
 
 2. **Ask once.** One numbered round, only what the repo cannot show: event
@@ -38,14 +38,18 @@ encodes that trade.
      is a manifest script run with it. A missing script reads "none yet:
      ticket 01 adds it". An existing `AGENTS.md` is amended in
      place; sections the template lacks stay word for word.
-   - `CLAUDE.md`: absent → write a file holding only `@AGENTS.md`. Present
-     without that line → add it as the first line.
+   - `CLAUDE.md`: Claude Code reads `AGENTS.md` on its own when no
+     `CLAUDE.md`, `.claude/CLAUDE.md` or `CLAUDE.local.md` sits in the repo, at
+     or above the working directory; the user's own `~/.claude/CLAUDE.md` is
+     outside this check. None of those → write no `CLAUDE.md`. One exists and
+     lacks `@AGENTS.md` → `AGENTS.md` does not load. Leave the file unedited
+     and propose that import as its first line in the report; the user decides.
 
    Show every draft in one message, take one confirmation, then write.
 
 5. **Report**: files written, slots still open, the tracker step if step 3
-   flagged it, then stop. The kickoff sequence lives in the written
-   `AGENTS.md`.
+   flagged it, the `CLAUDE.md` import line step 4 proposes, if any, then stop.
+   The kickoff sequence lives in the written `AGENTS.md`.
 
 ## Template
 

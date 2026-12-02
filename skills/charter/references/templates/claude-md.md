@@ -1,15 +1,8 @@
 <!--
 Template notes (do not copy into output):
-- Tier scaling: prototype → half a page, guardrails + conflict clause only, no
-  architecture.md references; product → the full template, lean; platform → full
-  template plus any project-specific sections the interview surfaced.
-- If a CLAUDE.md already exists: add/update ONLY a clearly delimited charter section
-  (between the markers below); leave everything else untouched.
-- Wording must stay tool-agnostic (say "agent", not the name of any product).
-- An AGENTS.md with no CLAUDE.md, or with a CLAUDE.md that only imports it: this block,
-  markers included, goes in AGENTS.md and no CLAUDE.md is written.
-- No AGENTS.md: offer to mirror the file as AGENTS.md; same content, both maintained
-  together.
+- As long as the project needs. Reference architecture.md and the ADRs only if they
+  exist. With no ADRs, drop "Locked decisions" and the "Conflict clause".
+- Which file, and what stays untouched in it: SKILL.md step 5.
 - Guardrail IDs are stable. Number from the highest G- ID already in the file. A G- rule
   already in the file stays where it is; cite its ID rather than restating it.
 - Trace: (ADR-NNN), or (user rule) for a rule the user stated with no tradeoff to record.

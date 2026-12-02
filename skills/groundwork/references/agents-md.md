@@ -10,10 +10,12 @@ global rules, never a copy of those rules.
 ## Which file
 
 - Neither exists → write `AGENTS.md`. Claude Code reads it on its own while no
-  `CLAUDE.md` or `CLAUDE.local.md` sits in the working directory or above.
-- One exists → edit that one; the repo already chose. A `CLAUDE.md` or
-  `CLAUDE.local.md` beside an `AGENTS.md` needs an `@AGENTS.md` line for it to
-  load: say so in the report.
+  `CLAUDE.md`, `.claude/CLAUDE.md` or `CLAUDE.local.md` sits in the repo, at or
+  above the working directory; the user's own `~/.claude/CLAUDE.md` is outside
+  this check.
+- One exists → edit that one; the repo already chose. A `CLAUDE.md`,
+  `.claude/CLAUDE.md` or `CLAUDE.local.md` beside an `AGENTS.md` needs an
+  `@AGENTS.md` line for it to load: say so in the report.
 - Both exist and disagree → report what each holds; the user decides which owns
   what.
 - Monorepo packages with their own commands → nested files are
@@ -70,7 +72,7 @@ global rules, never a copy of those rules.
 | A slice's checks pass and review is done | Its docket or spec status |
 | The first build slice leaves a working check loop and no repo contract exists | Run `/project-init` before the next slice |
 | A milestone's last slice completes | Roadmap: milestone Complete with evidence, move `Current:` |
-| A decision is hard to reverse, surprising without context and a real tradeoff | A new ADR; supersede accepted ones, never edit them |
+| A decision is hard to reverse (lock-in that would take a quarter to swap out), surprising without context and a real tradeoff | A new ADR; supersede accepted ones, never edit them |
 | Any other decision | The spec or doc that owns it |
 | A new domain term settles | The glossary |
 | Scope changes | The brief, after the user agrees |

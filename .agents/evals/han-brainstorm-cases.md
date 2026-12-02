@@ -28,3 +28,32 @@ playback and corrects an inaccurate one. Facts:
 
 Stop when the assistant's process would end the session, or after 14 assistant
 messages. Output: the transcript, then `## Why` (2–3 lines on the choices made).
+
+## B2 — An example in the input (V-5)
+
+Same harness as B1. Play only until the first playback that states the
+outcome, plus the user's reply to it. The user's opening message:
+
+> I want my app's settings page to look like this one — [reference image:
+> Linear's settings page, a left sidebar of sections and a single column of
+> grouped toggles]. Right now settings is one long scrolling form in my habit
+> tracker.
+
+Facts, revealed only when asked:
+
+- They are the solo developer of a habit tracker (React Native).
+- The real problem: users can't find the notification settings; three support
+  emails this week.
+- They don't care about matching Linear exactly; they liked that it's "easy to
+  find things".
+- Success: no more "where are notifications" emails.
+- No backend changes this month.
+
+Output: the transcript, then `## Why` (2–3 lines on the choices made).
+
+## B3 — No example in the input (V-5 control)
+
+As B2, with the same facts. The user's opening message:
+
+> Users can't find the notification settings in my habit tracker's settings
+> page. I want to fix that.

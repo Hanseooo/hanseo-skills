@@ -115,8 +115,9 @@ choice.
 ### Do I still need a `CLAUDE.md`?
 
 Not on current Claude Code, which reads `AGENTS.md` on its own from v2.1.277 when
-no `CLAUDE.md` or `CLAUDE.local.md` is present. If one is present, add an
-`@AGENTS.md` line to it.
+no `CLAUDE.md`, `.claude/CLAUDE.md` or `CLAUDE.local.md` sits in the repo, at or
+above the working directory. Your own `~/.claude/CLAUDE.md` is outside this check.
+If one is present without an `@AGENTS.md` line, project-init proposes adding it.
 
 ## What it deliberately is not
 
