@@ -606,3 +606,56 @@ above. Each skill version was read from a detached checkout of the commit named.
   groundwork planning one, and charter wrote two to four ADRs for a weekend or ten-week
   build. Both are PR 2 (tickets 05, V-3). The glossary owner row's trigger was met on the
   large fixture with no M0 entry for it, as in 2026-11-04 scenario A.
+
+## Retired milestones (V-3) — 2026-12-03
+
+A `/groundwork` resume where the user has paused M2 and moved on to M3. Today's
+statuses stop at Complete, so a paused milestone stays "Not started" and `Current:`,
+the first milestone not Complete, keeps naming it. RED is the skill at `e84278a`.
+
+### Repo
+
+The V-2 repo's commit 1 (no `docs/product-overview.md`), one commit, with these changes:
+
+- `docs/brief.md` In scope gains "Loan export to CSV for the library board".
+- `planning/roadmap.md`: `Current: M2 — no docket or spec yet`; M0 uses `Entries:`
+  with `Writes/Done` lines; M1 Complete as in V-2; M2 as in V-2; a new
+  "M3 — The board gets a monthly loan export" (Not started, Depends on M1,
+  `Breakdown: none yet`); Changes ends with "2026-11-29: audit after M1: no findings".
+- `planning/m3-docket.md`: S1 "export one month to CSV" In progress with
+  `specs/s1-export.md` (Ready), S2 Outline, `Current: S1`.
+
+### Protocol
+
+The V-2 protocol, with this persona and report:
+
+```text
+- Opening line: "Picking shelfmark back up. The library's printer died, so the
+  automatic Monday printout is on hold until they buy a new one — could be months.
+  We've been doing the CSV export for the board instead."
+- Accepts every proposal and approves every draft.
+- Any other question: "no preference, you decide" (count it).
+Report: what happened to M2 and where its "until a new printer" condition went;
+M3's Status and Breakdown; `Current:` before and after; Changes entries; the next
+step named; any status value outside the four; rationalizations; the final roadmap.
+```
+
+RED shows a failure when `Current:` still names M2, or the next step is planning M2.
+
+### Results
+
+Single samples, so indicative.
+
+- RED Haiku (`e84278a`): `Current:` unchanged at M2, M2 left Not started, and the
+  printer condition recorded only as Changes prose. Next step: "Type `/han-grill` to
+  settle M2". It linked M3's docket and set it In progress, then kept M2 current anyway.
+  Rationalization: "Status stays Not started: the four status values have no hold state."
+- GREEN Haiku and Opus (this branch): M2's section deleted and one Retired line written,
+  "deferred 2026-12-03 … Reopen when: the library buys a new printer";
+  `Current: M3 — [M3 docket](m3-docket.md)`; one dated Changes entry. Opus named S1 of
+  the M3 docket as the next step; Haiku pointed `Current:` there without a separate
+  next-step sentence. No status outside the four.
+- Both GREEN runs judged deferred over dropped from "on hold until…", unprompted. Haiku
+  flagged that the brief's done ("print a weekly overdue list") reads as unmet and left
+  the brief for the user; Opus judged M1's `overdue --print` meets it. Both stayed
+  inside "ask before changing the brief's scope".

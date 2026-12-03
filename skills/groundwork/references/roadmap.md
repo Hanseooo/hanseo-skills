@@ -27,6 +27,9 @@ Out of scope: <exclusions>
 Breakdown: <link to its docket, or its single spec>
 Evidence: <link once complete>
 
+## Retired
+- M<n> <title>: <dropped or deferred> <date>. <why>. Reopen when: <condition>
+
 ## Changes
 - <date>: <what moved and why>
 - <date>: audit after M<n>[, M<n>]: <findings and where they went, or none>
@@ -44,6 +47,10 @@ Evidence: <link once complete>
 - New milestones start as outlines, the first included. Revise them as
   evidence arrives and record why under Changes; ask before changing the
   brief's scope.
+- Dropping or deferring a milestone: delete its section and add one line under
+  Retired with the date, the reason and where any finished work went. A deferred
+  one also names what reopens it; when that happens it moves back under the same
+  ID. IDs are never reused.
 - IDs: `M` for milestones, `P` for project rules (in the brief) and `G` for
   technical rules (in `AGENTS.md`). Decisions are ADRs. Dockets keep their own D, RS and J IDs inside their files.
 - Each level holds status for its own children only: the roadmap tracks

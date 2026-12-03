@@ -128,7 +128,9 @@ Update the existing project roadmap; one roadmap per project. The **current
 milestone** is the first one not Complete.
 
 1. **Reconcile** the roadmap with what is on disk: mark finished M0 entries
-   with their links, and name the next one.
+   with their links, and name the next one. A milestone the user has paused or
+   dropped, or that work has moved past, → propose retiring it
+   (`references/roadmap.md`), so `Current:` names the milestone being built.
 2. **Audit.** Any milestone Complete with no audit under Changes → run the
    audit once for all of them, and record it under Changes with the date and
    the milestones it covers. M0 stays closed as history: accepted findings,
