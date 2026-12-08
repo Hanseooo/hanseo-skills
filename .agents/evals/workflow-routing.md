@@ -1,5 +1,9 @@
 # Workflow routing — evaluation notes
 
+The spec routing below describes the November version. The [December handoff
+evaluation](design-spec-handoff.md) covers the later plan-file route and the
+cases in which tickets or direct implementation still fit.
+
 Agreed 2026-11-11 through a `/han-grill` session. Maintainer material, outside
 installed skills. The owner asked for Haiku subagents only. Every result below
 is one Haiku sample per case: it shows the wording is followable, not that it

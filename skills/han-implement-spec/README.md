@@ -80,11 +80,12 @@ polling.
 | Report | Branch or PR | Adds mode per frontier, check results, open findings, changed test expectations and a roadmap status link. |
 | No subagents | Not handled | The main session builds each ticket in graph order. |
 
-Shared with Matt's: the integration branch, task-graph frontier, context pointers, one fresh agent per ticket, `/tdd`, and a final `/code-review`.
+Both skills use an integration branch, blocking relationships, context pointers, a fresh agent per ticket when available, `/tdd` and `/code-review`. Han's review budget determines when review happens.
 
 ## When not to use it
 
 - **One ticket, or a brief with no ticket graph:** use `/stint` or `/implement`.
+- **An approved Markdown plan or named task range:** use [han-execute-plan](../han-execute-plan/README.md).
 - **Tickets lack blocking edges or classifications:** run `/han-to-tickets`
   first, or expect the skill to judge tiers and modes from thinner evidence.
 - **You want Matt's always-parallel design unchanged:** use `/implement-spec`.

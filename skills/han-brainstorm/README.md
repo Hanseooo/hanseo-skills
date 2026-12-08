@@ -8,9 +8,9 @@ will know it worked, and what is off limits.
 
 ## Where this sits
 
-Before `/han-grill`. han-brainstorm settles what and why; `/han-grill` takes
-the brief as its intake and settles how, starting with a comparison of whole
-approaches. Small, obvious changes can be built straight from the brief. A
+Use it when the problem or desired outcome is unclear. If design choices remain,
+`/han-grill` picks up the confirmed brief. It compares approaches when one still
+needs choosing. Small, obvious changes can be built straight from the brief. A
 question about whether a product should exist at all belongs to
 `/product-discovery`.
 
@@ -38,14 +38,15 @@ never get the reminders that bring users back), and none marked an assumption.
 - **A checkable end.** Actor, outcome, success and boundaries are each stated
   or written down as an assumption, then one integration check combines two of
   your statements to find the consequence neither mentions.
-- **A routed close.** One suggested next step: `/han-grill`, build, stop, or
-  `/product-discovery`. You start it.
+- **A routed close.** A confirmed brief can go directly to the next step.
+  Open design choices go to `/han-grill`; a settled brief for another builder
+  goes to `/han-to-spec`. Small changes can be built in the current session.
 
 ## When not to use it
 
 - **You already know the goal and need choices made:** use `/han-grill`.
-- **You want a written design doc and implementation plan:** use Superpowers
-  `brainstorming`, which hands to `writing-plans`.
+- **You already have an agreed design and want files:** use `/han-to-spec`,
+  then `/han-write-plan` when the next builder needs an ordered plan.
 - **The task is clear and small:** just ask for it.
 
 ## Install

@@ -30,8 +30,11 @@ requires no companion skill and produces an agreement in the conversation.
    frontier. Access limits remain explicit rather than becoming guessed facts.
 4. After each answer, update the tree and test consequences through the user
    journey, relevant failure/recovery states, keyboard/focus, data and system
-   boundaries. Challenge contradictions with earlier constraints. Explore
-   consequential branches without introducing speculative product scope.
+   boundaries. When several agreed choices shape the same journey, walk the
+   user through it up to the next open decision. Show what they would see or
+   do, then ask the question at that point. A standalone choice can go
+   straight to its question. Challenge contradictions with earlier constraints.
+   Explore consequential branches without introducing speculative product scope.
 5. Probe code structure where a choice is consequential: hard to reverse, or
    two reasonable implementers would build it differently. Typical cases are
    extending an existing module versus adding one, seam placement, data
@@ -90,8 +93,8 @@ if the user pauses or ends early. Reopen settled choices for material new
 evidence or changed requirements, explaining the conflict first.
 
 Stop at the interview boundary. Writing a spec, creating tickets, implementing,
-committing and publishing are separate requests. End the recap with one
-suggested next step, by who builds it: this session → build from the recap,
-no spec needed; another session or agent → `/han-to-spec` first, so the
-agreement survives the handoff. Unknown → name both. The user starts it;
-nothing is invoked automatically.
+committing and publishing are separate requests. Honor the user's chosen
+handoff. When they want a written design, suggest `/han-to-spec`, including
+when they will build in this session. Otherwise suggest building from the
+recap in the same session or `/han-to-spec` for a fresh builder. If the
+builder is unknown, name both options. The user starts the next step.

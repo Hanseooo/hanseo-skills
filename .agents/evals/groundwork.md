@@ -659,3 +659,21 @@ Single samples, so indicative.
   flagged that the brief's done ("print a weekly overdue list") reads as unmet and left
   the brief for the user; Opus judged M1's `overdue --print` meets it. Both stayed
   inside "ask before changing the brief's scope".
+
+## Deferred decision handoff
+
+Give fresh agents the same intake request with the old and revised Groundwork
+instructions. Ask for affected doc excerpts. M1 private notebooks can ship.
+Ownership after the creator leaves must be settled before M2 defines shared
+access. M3 exports needs that answer too. Invite expiry already belongs to
+the invitations slice in M2's docket. A new team will resume from the brief,
+roadmap and agent instructions. Ask what changes if an open-decision backlog
+already exists at `planning/decisions.md`.
+
+- Baseline used the brief or existing backlog, linked M2 and M3 and kept
+  invite expiry local. Its generated agent instructions only said “Read when
+  planning milestone work”. Both roadmap links targeted a heading with no
+  instruction to retarget them when the open entry was removed.
+- Revised skill, same request, fresh agent: preserved those ownership choices
+  and produced a maintenance row directing the next team to record the answer,
+  retarget every affected milestone link and remove the open entry together.

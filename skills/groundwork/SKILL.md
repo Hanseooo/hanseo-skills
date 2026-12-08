@@ -50,8 +50,9 @@ confirmation. How to reason, what to ask and which sections fit stay open.
 2. Commands belong to `/project-init`. Intake leaves an existing Commands
    section exactly as it is, wrong lines included, and lists each problem in
    the report, and in the `/project-init` kickoff when that entry is handed off.
-3. An unanswered question becomes an M0 entry or a brief open question. Prose
-   states only what is settled.
+3. Foundation work belongs in M0. Route open project decisions using the
+   [brief guidance](references/brief.md). Questions within a feature or slice
+   stay with its docket or spec. Prose states only what is settled.
 4. A doc whose trigger is unmet stays unwritten.
 5. Versions, counts and file lists stay in config and git; docs point there.
 6. Code wins. A doc that contradicts the code is reported with both sides cited.
