@@ -74,6 +74,7 @@ global rules, never a copy of those rules.
 | A milestone's last slice completes | Roadmap: milestone Complete with evidence, move `Current:` |
 | A decision is hard to reverse (lock-in that would take a quarter to swap out), surprising without context and a real tradeoff | A new ADR; supersede accepted ones, never edit them |
 | Any other decision | The spec or doc that owns it |
+| An open project decision is settled | Record the answer in its owning doc or ADR, point affected milestone links to the answer, and remove the open entry in the same change |
 | A new domain term settles | The glossary |
 | Scope changes | The brief, after the user agrees |
 ```
