@@ -9,9 +9,8 @@ or the project's usual spec folder when no tracker is configured.
 
 ## Where this sits
 
-Use after a design discussion, including `/han-grill`, and before
-`/han-to-tickets`, `/stint` or your usual implementation workflow. Each skill works
-independently. It uses existing tracker configuration when present and works
+Use after a design discussion, including `/han-grill`, when you want a written
+agreement about behavior. It uses existing tracker configuration when present and works
 locally without it. No Docket or companion skill is required.
 
 Adapted from Matt Pocock's
@@ -30,24 +29,26 @@ when a single outcome spans several tickets.
 
 ## How han-to-spec solves it
 
-Outcome stories keep related behavior together. Stable criterion identifiers
+The [design spec format](references/design-spec.md) keeps each capability's
+contract, example, compatibility decisions and checks together. Stable criterion identifiers
 keep small requirements visible and referenceable. Shared rules have one home,
 and a source coverage index makes omissions reviewable.
 
 An edge-case sweep checks each story and journey for limits, interruption,
 failure, persistence and locked or hidden targets. Each case lands in a table
 with its expected behavior and its home: an AC, an SH rule or an open decision.
-Ticket sessions inherit the cases instead of guessing them.
+Plans, tickets and direct builds can all refer back to those cases.
 
 Design rationale, existing behavior and unresolved decisions stay visible.
 The spec distinguishes required verification from evidence that it passed.
 
 A Ready spec's report ends with one suggested next step and what decided it.
-`/han-to-tickets`, then `/han-implement-spec`, when stories can be built in
-parallel, a risky shared piece blocks other stories, the change is a wide
-refactor, or someone else picks the work up. Otherwise `/stint <spec path>`,
-which builds from the spec without tickets. You run the step; the skill invokes
-nothing.
+Use [han-write-plan](../han-write-plan/README.md) for a portable build sequence
+and [han-execute-plan](../han-execute-plan/README.md) to run it. Choose
+[han-to-tickets](../han-to-tickets/README.md) for assignable work with tracked
+dependencies, or build directly with your usual executor when the spec is
+sufficient. The requested handoff takes precedence. A Draft identifies exactly
+what its open decisions block.
 
 ## Differences from Matt's
 

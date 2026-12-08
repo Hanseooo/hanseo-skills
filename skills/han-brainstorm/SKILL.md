@@ -1,6 +1,6 @@
 ---
 name: han-brainstorm
-description: Turn a vague itch into a confirmed brief of who has the problem, what should change and how success shows, ready for /han-grill.
+description: Turn a vague itch into a confirmed brief of who has the problem, what should change and how success shows, ready for /han-grill or /han-to-spec.
 disable-model-invocation: true
 ---
 
@@ -19,6 +19,12 @@ problem it would solve. When the user offers one, record it as their idea and
 ask what it is for.
 
 ## Ask
+
+First read any supplied brief. If the user has already confirmed the actor,
+outcome, success and boundaries, use that confirmation. If two confirmed
+statements still conflict, surface the consequence and ask only what resolves
+it. With a settled brief and no such gap, go directly to Close. The interview
+below is for a brief still being formed.
 
 1. Open by getting the user describing: one specific question anchored in a
    real moment or a concrete number. "When did you last notice this?" beats
@@ -62,6 +68,8 @@ If the user wants to stop earlier, play back what exists with the gaps marked.
 End with one suggested next step:
 
 - Choices remain about how → `/han-grill`, with this brief as its intake.
+- The how is settled and another person or session will build → suggest
+  `/han-to-spec` to preserve the agreement for that handoff.
 - The change is small and its how is obvious → build it from the brief.
 - Not worth building → say so and stop.
 - The real question is whether a product should exist at all →

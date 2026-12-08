@@ -36,79 +36,9 @@ This is an independent, user-invoked skill. No companion skill is required.
 
 ## Write the contract
 
-Scale detail to the feature, retaining every agreed behavior, constraint,
-boundary case and rationale. Use this structure:
-
-### Purpose and scope
-
-State the problem and solution from the user's perspective, intended users,
-included outcomes and explicit exclusions. Briefly identify existing behavior
-that constrains the change. Include agreed end-to-end acceptance journeys.
-
-### User stories and acceptance criteria
-
-Group by usable outcome. Give each story a stable `US-01` identifier and
-`As an <actor>, I want <outcome>, so that <benefit>` wording. Under each story,
-open with `Applies: SH-01, ...` naming applicable shared rules, or `Applies:
-None`. Give individually addressable criteria, such as `AC-01`, with a trigger
-and observable result. Retain IDs when revising and number additions without
-renumbering old references. A story may span several implementation tickets.
-
-Control details belong in explicit criteria. For example, one RGBA-authoring
-story can contain separate criteria for a shared keyframe diamond, labelled
-numeric Alpha and RGB edits preserving alpha. Grouping changes organization,
-never the detail or strength of a requirement.
-
-### Shared behavior
-
-Put cross-cutting rules in one authoritative place, with stable `SH-01` IDs
-and explicit references from affected stories. Record concrete entry/exit,
-feedback, relevant loading/empty/error/disabled states, recovery, undo and
-keyboard/focus behavior where agreed. Preserve state distinctions and
-exceptions. A generic "accessible" or "handles errors" cannot replace them.
-
-### Edge cases
-
-Sweep every story and journey for edge cases: empty, single and maximum
-inputs; invalid or refused input; interruption mid-action (cancel, Escape,
-mode switch, navigating away); failure and recovery, including data loss;
-ordering and concurrency; save, load, migration and export; locked, hidden or
-disabled targets; and interaction with existing features. Record each case that
-can occur in a table with three columns: the case, its expected behavior and
-its home (an AC, an SH rule or an open decision). A case without agreed
-behavior becomes an open decision, rather than an invented default or
-additional feature.
-
-### Design decisions and rationale
-
-Record agreed interactions, module responsibilities, data flow, interfaces,
-schema/compatibility rules, error handling and measured limits where relevant.
-Keep the reason for subtle choices beside the choice. If the reason was not
-recorded, say so; label inferred rationale. Name modules and contracts rather
-than speculative implementation paths. A decision-rich prototype snippet may
-be retained with its provenance. This section records design, not build steps.
-
-For code structure, point to the project's documented conventions and
-architecture docs rather than restating them. Record only feature-specific
-structure and deliberate exceptions, each with its reason. Where structure was
-not discussed, name the existing pattern the feature follows as verified
-existing behavior. A structural choice without an agreed answer that is hard
-to reverse, or that two reasonable implementers would make differently,
-becomes an open decision.
-
-### Verification
-
-Name confirmed seams, observable checks, existing test precedents and required
-acceptance evidence. Preserve supplied literal examples and tolerances.
-Separate required checks from actual results. Without execution evidence,
-verification is not run; a written spec establishes no passing behavior.
-
-### Open decisions, readiness and sources
-
-List unresolved choices/evidence and the exact behavior each blocks. Use Draft
-while consequential decisions or seam confirmation remain unresolved. A ready
-design means its prerequisites are settled, not that it is implemented or
-implementation is authorized. Preserve source links and decision identifiers.
+Read [Design spec format](references/design-spec.md) and apply it to the
+requested destination. Group the contract by capability so its examples,
+compatibility rules, criteria and blockers can be reviewed together.
 
 ## Check coverage and stop
 
@@ -129,9 +59,16 @@ breakdown and implementation are separate work.
 
 A Ready spec's report ends with one suggested next step and what decided it:
 
-- Any of these holds → `/han-to-tickets`, then `/han-implement-spec`: stories
-  that can be built in parallel; a risky shared piece other stories wait on; a
-  wide refactor; someone other than the user picks the work up.
-- None holds → `/stint <spec path>`, which builds from the spec directly.
+- Honor an explicitly chosen handoff. When a person or fresh agent needs a
+  Markdown build sequence, suggest `/han-write-plan <spec>`. This also suits
+  work whose order or checkpoints need explaining. A different builder alone
+  does not require tickets.
+- When separate owners or agents need assignable work, durable blocker tracking,
+  or independently scheduled migration batches, suggest `/han-to-tickets`.
+  The ticket graph can then go to `/han-implement-spec`.
+- For a clear change that can be built directly, suggest `/stint <spec>` or
+  the user's chosen executor.
 
-The user runs that step. A Draft spec's next step is its blockers.
+The user starts the next step. For a Draft, report each decision and the
+specific behavior it blocks. Identify any independently settled scope without
+presenting the entire Draft as ready to build.

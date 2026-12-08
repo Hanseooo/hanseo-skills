@@ -8,8 +8,10 @@ decisions into your project's glossary and decision record as they settle.
 ## Where this sits
 
 Use during discovery, in place of `/han-grill`, when the conversation is
-likely to fix vocabulary or make architectural choices worth recording. It
-hands off to `/han-to-spec` or any other spec workflow.
+likely to fix vocabulary or make architectural choices worth recording. The
+recap lists the documents changed and follows the same handoff as `/han-grill`.
+If this session will build, the agreement can be enough to start. When you want
+a written agreement for yourself or a fresh builder, the recap suggests `/han-to-spec`.
 
 A thin wrapper, like Matt Pocock's
 [`grill-with-docs`](https://github.com/mattpocock/skills): it loads
@@ -29,7 +31,7 @@ later sessions read only one of them.
 
 It finds the existing glossary and decision record before the first question
 and writes there in that file's own format and numbering. Matt's layout is the
-fallback for projects with neither.
+fallback for whichever record the project is missing.
 
 Doc edits are the only writes the interview makes. The closing recap lists each
 one, so the record and the agreement can be reviewed together.

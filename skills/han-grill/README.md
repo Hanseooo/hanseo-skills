@@ -16,6 +16,8 @@ and [`grilling`](https://github.com/mattpocock/skills/blob/main/skills/productiv
 with approach-comparison ideas from Superpowers
 [`brainstorming`](https://github.com/obra/superpowers/blob/v6.4.2/skills/brainstorming/SKILL.md).
 References inspected 2026-10-20: Matt's `main` and installed Superpowers 6.4.2.
+The later walkthrough change draws on
+[Superpowers 7.0.2's design playback](https://github.com/obra/superpowers/blob/v7.0.2/skills/brainstorming/SKILL.md#play-it-back).
 The interview is included here, so no upstream wrapper or skill is required.
 
 ## The problem
@@ -31,15 +33,16 @@ It keeps the decision tree and independent-question rounds. Choice questions
 have explicit benefit/cost slots and a recommendation grounded in known
 priorities or facts. Unknown intent gets an open question first.
 
-Answers reshape the next round. The recap preserves the choices, reasons and
-remaining uncertainty for a later handoff.
+When decisions interact, the interviewer walks through what you would
+experience before asking about the next open choice. The closing recap
+preserves the choices, reasons and remaining uncertainty for a later handoff.
 
 ## Differences from Matt's
 
 - **Costs are stated.** Each option has a benefit and a cost, and the recommendation names the goal or verified fact behind it. Without one, it says what would decide the choice.
 - **Unknown intent gets an open question** before any option is built on it.
 - **The approach comes first.** With the goal known and no approach chosen, the first round compares two or three whole approaches, one of them unlikely to be on your list (from Superpowers brainstorming). Choices that depend on the approach wait for that answer. A brief that names its approach skips this.
-- **The recap names a next step.** It keeps unresolved choices and what they block, then suggests one step: build from the recap when this session builds it, `/han-to-spec` first when another session or agent does.
+- **The recap names a next step.** Build from the agreement in the current session, or use `/han-to-spec` when you want a written design for yourself or another builder.
 - **Code structure is probed** where a choice is hard to reverse or two reasonable implementers would differ: module placement, seams, data ownership, reuse. Documented conventions are followed, not asked about. Matt's grilling leaves structure to whatever the conversation raises.
 - **Self-contained.** No wrapper skill is needed, and it stops at the agreement: no spec, tickets or commits.
 
@@ -47,7 +50,7 @@ remaining uncertainty for a later handoff.
 
 - **You have a vague itch, not a goal:** start with `/han-brainstorm`.
 - **You need one factual answer:** ask directly or inspect the source.
-- **Decisions are settled:** build from them, or use `/han-to-spec` when another session builds.
+- **Decisions are settled:** build from them, or use `/han-to-spec` to keep a written agreement.
 - **You want the upstream wrapper and interview unchanged:** use `/grill-me`.
 
 ## Install

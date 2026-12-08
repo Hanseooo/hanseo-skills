@@ -27,7 +27,7 @@
 - **decision record** — the six-line close of a product-discovery call on a bet of weeks or more: decision, confidence, strongest evidence, dominant risk, next action with its cap, and what would change it
 - **unread context** — codebase a run has not opened; the limit on how many tickets one stint may absorb, in place of a ticket count
 - **han-brainstorm** — an independent, user-invoked skill that turns a vague itch into a confirmed **brief**, settling what and why and leaving how to han-grill
-- **brief** — han-brainstorm's result: actor, outcome, success, boundaries, assumptions, the integration finding and parked ideas, confirmed by the user and kept in the conversation as han-grill's intake; distinct from groundwork's **project brief**
+- **brief** — han-brainstorm's confirmed account of the actor, outcome, success, boundaries, assumptions, integration finding and parked ideas. It stays in the conversation and can feed a design interview, a spec handoff or a small direct build. Groundwork's **project brief** covers the project as a whole.
 - **integration check** — combining two things the user said to name the consequence neither states; han-brainstorm's last probe before the brief
 - **han-grill** — an independent, model-invoked adaptation of grilling that compares meaningful options, their tradeoffs and evidence for recommendations
 - **han-to-spec** — an independent, user-invoked adaptation of to-spec that writes to the configured issue tracker or usual spec folder, with outcome stories, traceable acceptance criteria and shared UX rules
@@ -38,6 +38,8 @@
 - **blast radius** — the reach of a change through features, consumers or contracts, classified as local, shared or system-wide; distinct from the severity of a failure
 - **han-grill-with-docs** — an independent, user-invoked wrapper that runs han-grill and domain-modeling, writing settled terms and decisions to the project's existing glossary and decision record
 - **han-implement-spec** — an independent, user-invoked adaptation of implement-spec that builds a ticket graph on one integration branch, choosing sequential or parallel mode per frontier
+- **han-write-plan** — a user-invoked skill that turns agreed requirements into implementation plan files with ordered tasks and observable checks for the next implementer
+- **han-execute-plan** — a user-invoked skill that implements a Markdown plan or selected task range and records verified progress and unresolved decisions
 - **model tier** — economy, standard or strong: a role-based model choice that skills name instead of specific models; the harness maps it to whatever models it offers
 - **review budget** — how many `/code-review` runs a build run may spend; `/han-implement-spec` defaults to one, spent on the riskiest gate, because the user reviews the finished branch
 - **riskiest gate** — the review of the risky upstream ticket ranked first by blast radius, then complexity, then dependents, held before its dependents start

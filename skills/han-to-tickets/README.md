@@ -54,6 +54,7 @@ stay valid through earlier tickets' edits.
 
 - **Product behavior is undecided:** discuss it or use `/han-grill` first.
 - **An existing ticket is sufficient:** implement from that ticket directly.
+- **One builder needs an ordered sequence and checkpoints:** use [han-write-plan](../han-write-plan/README.md). A plan can also cover a single complex ticket.
 - **You want the upstream format without added assessments:** use `/to-tickets`.
 
 ## Install
