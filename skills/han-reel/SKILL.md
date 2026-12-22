@@ -15,9 +15,11 @@ HyperFrames renders the film: HTML and one GSAP timeline, drawn frame by frame. 
 Read `~/.han-reel/taste.md` if it exists: what this user liked and rejected in earlier films. If `~/.han-reel/brands/<brand>.md` exists, its answers fill the brief.
 
 ```
-sh <skill>/scripts/init.sh videos/<distinctive-slug>
+sh <skill>/scripts/init.sh videos/<distinctive-slug> [landscape|portrait|square]
 ```
 Fill in `brief.md` from the request, the product's site and its code. Ask for what is still missing in one round.
+
+If the user named no film they like and described no feel, include one question about it, following `reference/INSPIRATION.md`. If they gave either, use that and skip the question.
 
 Done when every row has an answer or a named default.
 
@@ -36,9 +38,11 @@ Write `docs/shotlist.md`:
 - **Shots**: time, exact words on screen, what moves and why, where the hits are.
 - **The hardest moment**: the one the film depends on.
 
-Draft three different ideas before choosing. The first is usually the one everybody has. Compare them with the taste log and with this user's last film, so films don't repeat each other.
+Write down the film anyone would make from the product's one-line description. That is the **obvious idea**: every agent reaches it first, and it usually acts out the main feature. Set it aside as the safe option.
 
-Send the user a short summary and wait for their OK. If they already approved the idea, or asked only for a fix, go on.
+Then draft three others. Start each from a detail only this product or this user gave you: a line of its copy, why it was made, the moment someone needs it. Have each carried by something different: an object, a person's moment, a place the camera travels through, the words themselves, a sound. Three objects are one idea three times. Compare them with the taste log and with this user's last film, so films don't repeat each other.
+
+Send the user all three, two sentences each, your pick first with the reason and its plan, then the safe option in one line. Wait for their choice. If they already approved an idea, or asked only for a fix, go on.
 
 ## 4. Test clip
 Build only the hardest moment, 4-8 seconds, following `reference/MOTION.md`:

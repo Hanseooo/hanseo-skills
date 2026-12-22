@@ -8,7 +8,7 @@ Makes motion-graphics films in code: launch videos, product reels, teasers, anim
 
 It directs [HyperFrames](https://github.com/heygen-com/hyperframes), which renders HTML and a GSAP timeline to video. It needs the HyperFrames skills and stops to ask for them if they are missing.
 
-It replaces a workflow built on Lukas's [Motion Reel Kit](https://www.weekly10x.com) and shares its opening steps (brief, real brand material, a shotlist you approve). The text and scripts are new. Ideas on motion timing and music choice come from [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) and [motion-video-kit](https://github.com/echris6/motion-video-kit).
+It replaces a workflow built on Lukas's [Motion Reel Kit](https://www.weekly10x.com) and shares its opening steps (brief, real brand material, a shotlist you approve). The text and scripts are new. Ideas on motion timing and music choice come from [motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) and [motion-video-kit](https://github.com/echris6/motion-video-kit). Reference films come from [What Ships](https://whatships.com/), and techniques for hard shots from [motionboard](https://motionboard.app/).
 
 ## The problem
 
@@ -19,6 +19,8 @@ Three habits caused it. Everything moved with the same curve and landed on a bea
 ## How han-reel solves it
 
 **You see a clip first.** The agent builds the hardest 4-8 seconds, with sound, and asks for your reaction before making the rest.
+
+**You choose between ideas that differ.** The agent sets aside the film anyone would make and offers three others, built from what you tell it. The obvious one stays available as the safe option.
 
 **Scenes hand over to each other.** Each scene is planned as an object that turns into the next one. Curves are chosen by what a move does, moves overlap, and only a few big moments land on the music.
 
@@ -74,7 +76,9 @@ HyperFrames collects pseudonymous usage data. `npx hyperframes telemetry disable
 /han-reel the motion in videos/launch feels stiff, redo it
 ```
 
-You answer one round of questions and approve a short idea. You then get a test clip in three versions, one per music track. Say what feels off and which track you like, and the full film follows.
+You answer one round of questions and choose an idea. If you gave no feel to aim for, you can send a film you like, look at three, or say "surprise me". You then get a test clip in three versions, one per music track. Say what feels off and which track you like, and the full film follows.
+
+The best thing to tell it is why you made the product, or the moment someone needs it. Ideas start there.
 
 The more specific your reaction, the better the next version. "The card lands too softly at 0:03" helps more than "make it pop".
 

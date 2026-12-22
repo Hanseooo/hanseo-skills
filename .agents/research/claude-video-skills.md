@@ -113,6 +113,22 @@ These disagree and are choices, not laws: launch-video-skills locks the camera w
 
 Left out: fixed shot recipes as a default, the 25-item ban list as a gate, and synth scores. Each would narrow the skill or bring back what the user rejected.
 
+## Reference sites
+
+Checked 2026-12-22. Both are used through `skills/han-reel/reference/INSPIRATION.md`.
+
+**[What Ships](https://whatships.com/)** is an independent, curated directory of launch films posted on X.
+
+- `https://whatships.com/search-index.json` (2.35 MB, no sign-in) held 4,406 films, 135 tools and 17 studios. Each film has a name, page, author, category and poster image. It also offers an MCP server, which han-reel does not need.
+- The text describes products, not styles: "stop motion" 0 hits, "playful" 3, "calm" 8. Test agents searching it by subject offered mostly calendar apps for a calendar product.
+- The posters fill that gap. Twelve downloaded in about a second and showed clearly different looks side by side. They say nothing about movement.
+- Films belong to their owners. Its terms ask for credit to the product, the company, the What Ships page and the original post, and it is not a download service.
+
+**[motionboard](https://github.com/krisyangdev/motionboard)** (MIT, read at commit `c9bbe62`) holds 120 HyperFrames shot recipes: openings, product reveals, features, transitions and endings.
+
+- Many rebuild shots from Apple, Linear and Figma films, and its quality bar is matching the preview exactly. Its NOTICE says the original films belong to their owners.
+- That makes it a good place to learn how a hard shot is built, and a poor source of ideas.
+
 ## Not checked
 
 - No project publishes a controlled comparison for its current version.

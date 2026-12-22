@@ -67,4 +67,5 @@
 - **han-reel** — the model-invoked skill that makes motion-graphics films with HyperFrames, showing a test clip before the full build
 - **scene handoff** — in han-reel, how one scene becomes the next: the object, position or direction that carries across the cut; unrelated to a session or spec handoff
 - **hit / flow** — han-reel's split of a film's moments: two to five hits land exactly on the music, and everything else flows, timed to the move before it
+- **obvious idea** — in han-reel, the film anyone would make from a product's one-line description; written down first and offered only as the safe option
 - **taste log** — `~/.han-reel/taste.md`, the user's own words about past films with the narrowest lesson from each; kept outside the skill so updates don't erase it

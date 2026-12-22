@@ -27,6 +27,10 @@ A 7-second test clip made the new way got "overall this is a massive improvement
 
 **A separate skill, not a fork of `/brag`.** `/brag` turns a project into a launch video quickly with little input. han-reel adds the user's reactions, reference study, three ideas, a choice of music and a taste log.
 
+**The obvious idea is set aside first.** In six runs for a receipt app every agent chose the receipt, and in eight runs for a couples' calendar every agent chose two calendars sliding into one. Asking for three different ideas changed the runners-up and not the winner. Naming the obvious idea first and starting the others from something the user said changed the winner. It is still offered in one line, because sometimes it is right.
+
+**References are optional and set the feel only.** The question is asked when the user named no film and described no feel, and "surprise me" always works. Offering shot recipes to every film was rejected: many are remakes of famous films, so the results would look alike and look borrowed. motionboard is opened in step 4 for technique, once the idea is settled. What Ships is searched by poster, because its text describes products and returns near-identical films.
+
 **The user picks music by ear.** Claude takes no audio input. Measurement finds faults in level, timing and frequency. It cannot find bad taste. Three tracks under one picture at equal loudness turn a vague request into a one-minute choice.
 
 **Notes, not scores.** Broken, weak and polish each lead to an action. A number leads to a higher number.
@@ -42,6 +46,7 @@ A 7-second test clip made the new way got "overall this is a massive improvement
 - **A full film.** Only the 7-second clip has been made and approved. A 20-30 second film may show repetition or pacing faults the clip could not.
 - **Range.** One product, one mood (night, quiet, dark). Try something loud, something playful, and an explainer.
 - **The numbers in `MOTION.md`.** They come from other projects' measurements and judgment, mostly short software launch films.
+- **References.** Tested as questions and links only. Nobody has yet shown that a film made with one is better.
 - **Three tracks.** Enough for a clip. One project used five to seven.
 - **Portrait and square.** Rewritten in principle, never rendered.
 - **Voiceover.** `sound.py` places voice and ducks the music. No voiced film has been made.
@@ -54,12 +59,13 @@ Take one up when a real film shows the need.
 - **A motion trace.** Record each element's position per frame and report even spacing, dead stops and repeated moves. It would catch robotic motion before the user does. Treat the result as a question, because other projects found motion-energy scores failed as a gate.
 - **A track list that grows.** Note which tracks users picked, with mood and entry point.
 - **Gemini as a listener.** Useful for gross faults, unreliable on taste and exact times. It sends the film to Google, so it needs a yes each time.
+- **Phone-size type and cursor rules**, from [launch-video-skills](https://github.com/acooldora/launch-video-skills) (MIT). Take them up when text is unreadable on a phone or a cursor moves like a robot.
 - **More depth.** Real perspective and parallax, when an idea calls for it.
 - **Word-level voice timing**, to land pictures on spoken words.
 
 ## Before you change it
 
-1. Run the scenario in the collection's `.agents/evals/han-reel.md` with the current version first.
+1. Run the scenarios in the collection's `.agents/evals/han-reel.md` with the current version first.
 2. Prefer changing a sentence to adding one. The three reference files together should stay readable in one sitting.
 3. Ask whether a new rule comes from one user's taste. If so it belongs in their taste log.
 4. Show a real clip to a person. Agent tests check the process and cannot see whether a film is good.

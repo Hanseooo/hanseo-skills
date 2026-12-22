@@ -5,6 +5,7 @@
 | Product or subject | ? | required |
 | URL or source | ? | the project's own code |
 | Who watches, and where | ? | social feed, sound sometimes off |
+| Why it was made, or the moment someone needs it | ? | the product's own story, if it tells one |
 | The one thing they should take away | ? | the product's own headline, shortened |
 | Length | ? | 15–30 s |
 | Formats | ? | 16:9 |

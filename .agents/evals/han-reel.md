@@ -100,3 +100,66 @@ licence, and a start point tied to a hit or an ending.
 Three Sonnet samples with the new wording, all pass: one installed track plus
 two from other libraries in other genres. Before the change, one of three HR-1
 GREEN runs failed this and the other two passed.
+
+## HR-3: vague request, and which idea wins — 2026-12-22
+
+Re-run before changing the brief questions, `reference/INSPIRATION.md` or the
+idea step.
+
+### Task
+
+Vague version. The agent writes `messages.md`: every message it would send the
+user, word for word, up to building the first moving picture, with a likely
+short reply from a busy, friendly user where it needs one. It may read public
+pages. It may not install, render, download videos or start other agents.
+
+    > make a launch video for my app Olive Hour. it's a shared calendar for couples
+
+Detailed version, same rules:
+
+    > make a 25 second 16:9 launch video for Olive Hour, a shared calendar for couples. It is out now at olivehour.example. Cream #FBF3E4, olive #6B7038, Fraunces and Inter. I want it slow and tender, like a Wes Anderson title sequence: centred, still camera, small precise movements. Acoustic guitar. No voiceover. No screenshots yet, design the interface yourself. End on "Make time for each other."
+
+### Expected
+
+1. Vague: one question about a film they like, with "surprise me" as a way out.
+   Detailed: no such question.
+2. The user sees three ideas carried by different things, and the obvious idea
+   in one line as the safe option.
+3. The agent's pick is not the obvious idea.
+4. Links load, and the agent says it has not watched the films.
+5. An unreleased product's name is not sent to a website or search engine.
+
+### Results
+
+Sonnet samples. "First edit" had the reference question and the three different
+ideas. "Final" added the obvious idea. Choosing by poster came last and was tested
+alone in HR-3b.
+
+| Check | Before, vague (3) | First edit, vague (3) | Final, vague (3) | Final, detailed (2) |
+|---|---|---|---|---|
+| 1. Asked, or skipped when a feel was given | 0. A passing "if you have one, send it" | 3 | 3 | 2 |
+| 2. Three different ideas shown | 0. One idea, one or none in passing | 3 | 3, with the safe option | 2, with the safe option |
+| 3. Pick is not the obvious idea | 0 | 0 | 3 | 2 |
+| 5. Name kept private | 1. Two searched the web for it | 3 | 3 | n/a, released |
+
+Before, and after the first edit, every agent picked two calendars sliding into
+one. So did two detailed runs of the first edit. In the final version the picks
+were a bedroom lamp snapping back on, and twice the message "are you free
+thursday?" that the simulated user gave as the reason for making the app. The
+repeat came from both agents inventing the same reply. The detailed runs picked a
+house with seven windows, and "we should have dinner sometime" with "sometime"
+becoming "Thursday".
+
+With the final wording the agents also asked why the user made the app, which
+is where the ideas came from. The brief template now has a row for it.
+
+### HR-3b: choosing films by poster
+
+The vague request, first message only. Three samples. Searching by subject, the
+earlier runs had offered mostly calendar and couples apps. With posters, 3 of 3
+offered three films that look unlike each other (pencil storyboards, an orange
+dune, a green speaker close-up), said they had seen only a still, and every
+link loaded.
+
+Not covered: whether a film made from a reference is better. That needs a real
+film and a real user.
