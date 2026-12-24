@@ -31,6 +31,7 @@ One skill sits upstream of all three: **product-discovery** decides whether a pr
 | [project-init](skills/project-init/README.md) | Write or audit a repo's AGENTS.md from repo evidence and a short interview: exact commands, run steps, testing contract, invariants and scope | user-invoked |
 | [hack-init](skills/hack-init/README.md) | Set up a hackathon repo's AGENTS.md so several people's agents build one demo in parallel: demo journey as scope, a walking-skeleton first ticket, folder lanes, and testing and review sized for a deadline | user-invoked |
 | [product-discovery](skills/product-discovery/README.md) | Decide what independent product to make, or whether to keep going with one, ending in a build / validate / narrow / kill call sized to the stakes | model-invoked |
+| [han-reel](skills/han-reel/README.md) | Make a motion-graphics film in code, such as a launch video or product reel: a test clip before the full build, recorded music you pick by ear, and a log of what you liked | model-invoked |
 
 ### Adapted skills
 
