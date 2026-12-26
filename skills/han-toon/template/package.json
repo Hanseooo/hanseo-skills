@@ -1,0 +1,7 @@
+{
+  "name": "toon-film",
+  "private": true,
+  "type": "module",
+  "scripts": { "toon": "node tools/toon.mjs" },
+  "dependencies": { "esbuild": "0.28.2", "puppeteer-core": "25.12.0", "three": "0.188.0" }
+}

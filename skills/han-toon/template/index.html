@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>film</title><link rel="icon" href="data:,">
+<style>
+@font-face { font-family: "Fredoka One"; src: url("assets/fonts/FredokaOne-Regular.ttf"); }
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #243043; }
+#gl { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+#ui { position: absolute; inset: 0; font-family: "Fredoka One"; }
+/* Clear of the apps' own buttons: the right 120 px and the bottom 370 px belong to TikTok and Instagram. */
+.cap { position: absolute; left: 90px; width: 860px; top: 1365px; text-align: center; font-size: 100px; line-height: 1.02; color: #fffcf4; -webkit-text-stroke: 26px #243043; paint-order: stroke fill; }
+.cap b { font-weight: 400; color: #ffd54d; white-space: nowrap; }
+.bubble { position: absolute; left: 0; top: 0; padding: 14px 44px 24px; background: #fffcf4; border: 12px solid #243043; border-radius: 64px; font-size: 84px; line-height: 1.05; color: #243043; white-space: nowrap; text-align: center; transform-origin: 50% 100%; }
+.bubble b { font-weight: 400; }
+.bubble i { position: absolute; bottom: -40px; margin-left: -28px; border: 28px solid transparent; border-bottom-width: 0; border-top: 40px solid #243043; }
+</style></head>
+<body><canvas id="gl"></canvas><div id="ui"></div><script src="build/film.js"></script></body></html>
